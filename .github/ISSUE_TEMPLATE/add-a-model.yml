@@ -1,0 +1,22 @@
+name: Suggest a model
+description: A model that The Library should have, old or new
+title: "Add: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Where are the model's files?
+      description: A link to the maker's own page.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Which license does it have?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should it be here?
+      description: What it does well, or why it should not be lost.

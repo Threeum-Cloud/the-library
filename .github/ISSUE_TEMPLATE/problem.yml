@@ -1,0 +1,20 @@
+name: Something does not work
+description: A download, a chat or a fact in the list
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Which model?
+      placeholder: gemma3-270m
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Paste what the terminal showed. Remove anything private first.
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Which computer?
+      placeholder: Mac with an M3 chip and 16 GB of memory

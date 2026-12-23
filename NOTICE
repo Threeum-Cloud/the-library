@@ -1,0 +1,11 @@
+The Library
+Copyright 2026 Threeum Cloud and contributors to The Library
+
+The chat engine that run.sh downloads is llama.cpp (https://github.com/ggml-org/llama.cpp),
+MIT License. It is not part of this repository. Its license file is saved next to it on your computer.
+
+The models are not part of this repository and are not covered by its license.
+Each model belongs to its maker and keeps the license its maker gave it.
+
+The names MindYard and The Library, the sprout logo and assets/cover.jpg are not covered by
+the Apache License. You may show them when you link to or write about this project.
