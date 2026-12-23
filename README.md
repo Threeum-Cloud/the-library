@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mindyard.threeum.cloud/library/"><img src="assets/cover.jpg" alt="The Library, spelled on the spines of books on a shelf. 300+ open models and growing. Take one home, free." width="760"></a>
+  <a href="https://mindyard.threeum.cloud/library/"><img src="assets/cover.png" alt="The Library, spelled on the spines of books on a shelf. 300+ open models and growing. Take one home, free." width="760"></a>
 </p>
 
 <p align="center">
@@ -84,5 +84,7 @@ The code and the list are under the [Apache License 2.0](LICENSE).
 ## Thanks
 
 To everyone who makes a model and lets the world have it. To [llama.cpp](https://github.com/ggml-org/llama.cpp), the engine behind the chat. And to ggml-org, Unsloth, bartowski and LM Studio Community, who pack models so that they fit on normal computers.
+
+<a href="https://mindyard.threeum.cloud/library/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg"><img src="assets/logo.svg" alt="The Library by MindYard" width="230"></picture></a>
 
 The Library is made by [MindYard](https://mindyard.threeum.cloud), part of Threeum Cloud. We are not affiliated with the makers of the models.
