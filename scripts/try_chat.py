@@ -6,6 +6,7 @@
 import os
 import pathlib
 import pty
+import re
 import select
 import shutil
 import subprocess
@@ -14,6 +15,7 @@ import tempfile
 import time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+HIDDEN = re.compile(r"\x1b\[[0-9;?]*[A-Za-z]")   # colors and other codes that a terminal does not show
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "gemma3-270m"
 
 
@@ -26,10 +28,10 @@ def main():
     if pid == 0:
         os.environ.update(MINDYARD_HOME=home + "/yard", TERM="xterm", NO_COLOR="1")
         os.execvp("bash", ["bash", "-c", f"cat '{file}' | bash"])   # the same way as curl ... | bash
-    seen = ""
+    raw = seen = ""
 
     def wait_for(words, seconds, start=0):
-        nonlocal seen
+        nonlocal raw, seen
         end = time.time() + seconds
         while words not in seen[start:]:
             if time.time() > end:
@@ -39,7 +41,8 @@ def main():
                     new = os.read(fd, 4096).decode("utf-8", "replace")
                 except OSError:
                     raise SystemExit(f"FAIL: it closed before {words!r}")
-                seen += new
+                raw += new
+                seen = HIDDEN.sub("", raw)
                 sys.stdout.write(new)
                 sys.stdout.flush()
 
@@ -49,7 +52,7 @@ def main():
         at = len(seen)
         os.write(fd, b"What is the capital of France? Answer in one sentence.\n")
         wait_for("Paris", 120, at)
-        wait_for("\n> ", 60, len(seen))
+        wait_for("\n> ", 60, seen.index("Paris", at))
         os.write(fd, b"/bye\n")
         wait_for("Saved in", 10, at)
         if os.waitstatus_to_exitcode(os.waitpid(pid, 0)[1]) != 0:
