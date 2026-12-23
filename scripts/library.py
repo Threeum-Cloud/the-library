@@ -22,6 +22,7 @@ VERSIONS = ["lighter", "standard", "better", "full"]
 CAN = {"tools", "thinking", "pictures", "sound", "search", "decision"}
 # Small files that sit next to a model but are not the model.
 HELPER = re.compile(r"mmproj|imatrix|mtp|draft|dflash|dspark|eagle3", re.I)
+ARCHIVE = ["Uncensored", "Code that can be tricked", "Runs its maker's code", "Read the license first", "Old file types"]
 REPO = re.compile(r"[\w.-]+/[\w.-]+")
 
 
@@ -51,10 +52,17 @@ def problems(models):
         for key in ("name", "maker", "about", "license"):
             if not m.get(key):
                 say(f"no {key}")
+        if m.get("archive") and m["archive"] not in ARCHIVE:
+            say(f"unknown archive shelf {m['archive']}")
         if set(m["can"]) - CAN:
             say(f"unknown ability {sorted(set(m['can']) - CAN)}")
         if not m["sizes"] and not m.get("original"):
             say("no files")
+        if bool(m.get("archive")) != bool(m.get("warnings")):
+            say("a model in the archive needs a warning, and only those have one")
+        for w in m.get("warnings", []):
+            if not w.get("title") or not w.get("text"):
+                say("a warning needs a title and a text")
         if m.get("original") and not REPO.fullmatch(m["original"]["repo"]):
             say("the original repo is not maker/name")
         for _, v in versions(m):
@@ -73,7 +81,22 @@ def problems(models):
     return bad
 
 
+def table(models, warn=False):
+    head = ["Model", "Made by", "What it does", "Smallest download", "Chat line", "License"] + (["Warning"] if warn else [])
+    out = ["| " + " | ".join(head) + " |", "| " + " | ".join(":-:" if h == "Chat line" else "---" for h in head) + " |"]
+    for m in sorted(models, key=lambda m: m["name"].lower()):
+        vs = [v for _, v in versions(m)]
+        small = size(min(v["bytes"] for v in vs)) if vs else f"{size(m['original']['bytes'])}, full set"
+        row = [f"[{m['name']}]({SITE}/library/{m['id']}/)", m["maker"], m["about"], small, "✓" if any(v["chat"] for v in vs) else "", m["license"]]
+        if warn:
+            titles = [w["title"].removeprefix("Warning: ") for w in m["warnings"]]
+            row.append("; ".join(t[0].upper() + t[1:] for t in titles))
+        out.append("| " + " | ".join(c.replace("|", "\\|") for c in row) + " |")
+    return out
+
+
 def catalog(models):
+    archive = [m for m in models if m.get("archive")]
     out = [
         "# Every model in The Library",
         "",
@@ -82,14 +105,22 @@ def catalog(models):
         "**Smallest download** is the lightest version we list. Models marked *full set* have only the maker's original files, for developers and servers. "
         "**Chat line** means that one line in a terminal downloads the model and starts a chat.",
         "",
-        "| Model | Made by | What it does | Smallest download | Chat line | License |",
-        "| --- | --- | --- | --- | :-: | --- |",
+        f"{len(archive)} of them are in [the archive](#the-archive): old, uncensored, or with a problem you should know about.",
+        "",
+        *table([m for m in models if not m.get("archive")]),
+        "",
+        "## The archive",
+        "",
+        "A library keeps the good and the bad. Read the warning before you take one of these home. We leave out anything malicious.",
     ]
-    for m in sorted(models, key=lambda m: m["name"].lower()):
-        vs = [v for _, v in versions(m)]
-        small = size(min(v["bytes"] for v in vs)) if vs else f"{size(m['original']['bytes'])}, full set"
-        row = [f"[{m['name']}]({SITE}/library/{m['id']}/)", m["maker"], m["about"], small, "✓" if any(v["chat"] for v in vs) else "", m["license"]]
-        out.append("| " + " | ".join(c.replace("|", "\\|") for c in row) + " |")
+    for shelf in ARCHIVE:
+        mine = [m for m in archive if m["archive"] == shelf]
+        if not mine:
+            continue
+        out += ["", f"### {shelf}", ""]
+        said = {w["title"]: w["text"] for m in mine for w in m["warnings"]}
+        out += [f"- **{title}.** {text}" for title, text in said.items()]
+        out += ["", *table(mine, warn=True)]
     return "\n".join(out) + "\n"
 
 

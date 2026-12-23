@@ -7,7 +7,11 @@ The easiest way: [suggest a model](https://github.com/Threeum-Cloud/the-library/
 - Anyone can download the files without asking for permission or signing in.
 - The maker's license lets people use the model. Name that license exactly as the maker does.
 - The files come from the maker, or from ggml-org, unsloth, bartowski or lmstudio-community.
-- The files are GGUF, or safetensors for the maker's full set. We do not list formats that can run code when they are opened.
+- The files are GGUF, or safetensors for the maker's full set. Older file types can run code when they are opened, so they only go in the archive, after we have read what is inside.
+
+A model that is uncensored, has a known problem or has an unclear license can go in the archive. Give it an `archive` shelf and at least one entry in `warnings`, in words that a beginner understands.
+
+We never list anything malicious: hidden code, leaked or stolen models, or models made to hurt people.
 
 Old models are welcome. So are small ones, and models for languages that are often left out.
 

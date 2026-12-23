@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mindyard.threeum.cloud/library/"><img src="assets/cover.png" alt="The Library, spelled on the spines of books on a shelf. 300+ open models and growing. Take one home, free." width="760"></a>
+  <a href="https://mindyard.threeum.cloud/library/"><img src="assets/cover.png" alt="The Library, spelled on the spines of books on a shelf. 600+ open models and growing. Take one home, free." width="760"></a>
 </p>
 
 <p align="center">
@@ -47,13 +47,25 @@ On Windows and on Macs with an Intel chip, you can download the models but the c
 
 | File | What it is |
 | --- | --- |
-| [library.json](library.json) | The list: 300+ models with maker, license, sizes and where each file is |
+| [library.json](library.json) | The list: 600+ models with maker, license, sizes, warnings and where each file is |
 | [CATALOG.md](CATALOG.md) | The same list, for reading |
 | [run.sh](run.sh) | The script that downloads a model and opens the chat |
 | [scripts/library.py](scripts/library.py) | Checks the list, and checks that every file is still there |
 | [scripts/try_chat.py](scripts/try_chat.py) | Downloads a small model and talks to it, as a test |
 
 The model files are not in this repository. They stay with their makers, and with the people who pack them into smaller sizes. The list says who, for every file.
+
+## The archive
+
+A library keeps the good and the bad. [The archive](CATALOG.md#the-archive) holds models that are old, uncensored, or have a problem you should know about:
+
+- **Uncensored:** the limits that most models have were taken out.
+- **Code that can be tricked:** a bad picture or document can make it run harmful commands on your computer.
+- **Runs its maker's code:** it only works with a program from its maker.
+- **Read the license first:** no business use, research only, extra rules, or not clear.
+- **Old file types:** files of this age can hide code. We read the inside of each one before we list it.
+
+Every model there has its warning in the list. New to AI? Start with a model outside the archive. We leave out anything malicious.
 
 ## Use the list in your own project
 
@@ -70,6 +82,7 @@ Each version has a `repo` and its `files`. The address of a file is `https://hug
 | `lighter`, `standard`, `better`, `full` | The same model in different file sizes. A bigger file keeps more of the original quality and needs more memory |
 | `chat` | The chat line works with this version |
 | `original` | The maker's own full set of files |
+| `archive`, `warnings` | The model is in the archive, and this is what to watch for |
 
 ## Add a model
 
