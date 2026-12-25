@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mindyard.threeum.cloud/library/"><img src="assets/cover.png" alt="The Library, spelled on the spines of books on a shelf. 600+ open models and growing. Take one home, free." width="760"></a>
+  <a href="https://mindyard.threeum.cloud/library/"><img src="assets/cover.png" alt="The Library, spelled on the spines of books on a shelf. 800+ open models and growing. Take one home, free." width="760"></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@ On Windows and on Macs with an Intel chip, you can download the models but the c
 
 | File | What it is |
 | --- | --- |
-| [library.json](library.json) | The list: 600+ models with maker, license, sizes, warnings and where each file is |
+| [library.json](library.json) | The list: 800+ models with maker, where they are made, license, sizes, warnings and where each file is |
 | [CATALOG.md](CATALOG.md) | The same list, for reading |
 | [run.sh](run.sh) | The script that downloads a model and opens the chat |
 | [scripts/library.py](scripts/library.py) | Checks the list, and checks that every file is still there |
@@ -81,8 +81,10 @@ Each version has a `repo` and its `files`. The address of a file is `https://hug
 | --- | --- |
 | `lighter`, `standard`, `better`, `full` | The same model in different file sizes. A bigger file keeps more of the original quality and needs more memory |
 | `chat` | The chat line works with this version |
+| `made_in` | Where the maker has its main office: `USA`, `EU`, `UK`, `China` or `elsewhere`. Left out when we could not confirm it |
 | `original` | The maker's own full set of files |
-| `archive`, `warnings` | The model is in the archive, and this is what to watch for |
+| `archive` | The model is in the archive, and on this shelf |
+| `warnings` | What to watch for. Some models outside the archive have one too |
 
 ## Add a model
 
@@ -96,7 +98,7 @@ The code and the list are under the [Apache License 2.0](LICENSE).
 
 ## Thanks
 
-To everyone who makes a model and lets the world have it. To [llama.cpp](https://github.com/ggml-org/llama.cpp), the engine behind the chat. And to ggml-org, Unsloth, bartowski and LM Studio Community, who pack models so that they fit on normal computers.
+To everyone who makes a model and lets the world have it. To [llama.cpp](https://github.com/ggml-org/llama.cpp), the engine behind the chat. And to ggml-org, Unsloth, bartowski, mradermacher and LM Studio Community, who pack models so that they fit on normal computers.
 
 <a href="https://mindyard.threeum.cloud/library/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg"><img src="assets/logo.svg" alt="The Library by MindYard" width="230"></picture></a>
 

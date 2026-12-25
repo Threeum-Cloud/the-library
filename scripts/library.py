@@ -19,7 +19,8 @@ from urllib.parse import quote
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://mindyard.threeum.cloud"
 VERSIONS = ["lighter", "standard", "better", "full"]
-CAN = {"tools", "thinking", "pictures", "sound", "search", "decision"}
+CAN = {"tools", "thinking", "pictures", "sound", "search", "decision", "voice", "creates"}
+MADE_IN = {"USA", "EU", "UK", "China", "elsewhere"}
 # Small files that sit next to a model but are not the model.
 HELPER = re.compile(r"mmproj|imatrix|mtp|draft|dflash|dspark|eagle3", re.I)
 ARCHIVE = ["Uncensored", "Code that can be tricked", "Runs its maker's code", "Read the license first", "Old file types"]
@@ -58,8 +59,10 @@ def problems(models):
             say(f"unknown ability {sorted(set(m['can']) - CAN)}")
         if not m["sizes"] and not m.get("original"):
             say("no files")
-        if bool(m.get("archive")) != bool(m.get("warnings")):
-            say("a model in the archive needs a warning, and only those have one")
+        if m.get("archive") and not m.get("warnings"):
+            say("a model in the archive needs a warning")
+        if set(m.get("made_in", [])) - MADE_IN:
+            say(f"unknown place {sorted(set(m['made_in']) - MADE_IN)}")
         for w in m.get("warnings", []):
             if not w.get("title") or not w.get("text"):
                 say("a warning needs a title and a text")
@@ -82,12 +85,12 @@ def problems(models):
 
 
 def table(models, warn=False):
-    head = ["Model", "Made by", "What it does", "Smallest download", "Chat line", "License"] + (["Warning"] if warn else [])
+    head = ["Model", "Made by", "Made in", "What it does", "Smallest download", "Chat line", "License"] + (["Warning"] if warn else [])
     out = ["| " + " | ".join(head) + " |", "| " + " | ".join(":-:" if h == "Chat line" else "---" for h in head) + " |"]
     for m in sorted(models, key=lambda m: m["name"].lower()):
         vs = [v for _, v in versions(m)]
         small = size(min(v["bytes"] for v in vs)) if vs else f"{size(m['original']['bytes'])}, full set"
-        row = [f"[{m['name']}]({SITE}/library/{m['id']}/)", m["maker"], m["about"], small, "✓" if any(v["chat"] for v in vs) else "", m["license"]]
+        row = [f"[{m['name']}]({SITE}/library/{m['id']}/)", m["maker"], ", ".join(p.capitalize() if p == "elsewhere" else p for p in m.get("made_in", [])), m["about"], small, "✓" if any(v["chat"] for v in vs) else "", m["license"]]
         if warn:
             titles = [w["title"].removeprefix("Warning: ") for w in m["warnings"]]
             row.append("; ".join(t[0].upper() + t[1:] for t in titles))
@@ -97,17 +100,26 @@ def table(models, warn=False):
 
 def catalog(models):
     archive = [m for m in models if m.get("archive")]
+    care = [m for m in models if m.get("warnings") and not m.get("archive")]
+    notes = {w["title"]: w["text"] for m in care for w in m["warnings"]}
     out = [
         "# Every model in The Library",
         "",
         f"{len(models)} models. This page is made from [library.json](library.json) by `scripts/library.py catalog`, so please do not edit it by hand.",
         "",
         "**Smallest download** is the lightest version we list. Models marked *full set* have only the maker's original files, for developers and servers. "
-        "**Chat line** means that one line in a terminal downloads the model and starts a chat.",
+        "**Chat line** means that one line in a terminal downloads the model and starts a chat. "
+        "**Made in** is where the maker has its main office. It is empty when we could not confirm it.",
         "",
         f"{len(archive)} of them are in [the archive](#the-archive): old, uncensored, or with a problem you should know about.",
         "",
         *table([m for m in models if not m.get("archive")]),
+        "",
+        "## Good to know first",
+        "",
+        "These models are not in the archive, but read the note before you use one.",
+        "",
+        *[f"- **{t}.** {text} *{', '.join(sorted((m['name'] for m in care if t in [w['title'] for w in m['warnings']]), key=str.lower))}*" for t, text in notes.items()],
         "",
         "## The archive",
         "",
