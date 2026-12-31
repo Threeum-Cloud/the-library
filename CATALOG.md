@@ -1,6 +1,6 @@
 # Every model in The Library
 
-820 models. This page is made from [library.json](library.json) by `scripts/library.py catalog`, so please do not edit it by hand.
+967 models. This page is made from [library.json](library.json) by `scripts/library.py catalog`, so please do not edit it by hand.
 
 **Smallest download** is the lightest version we list. Models marked *full set* have only the maker's original files, for developers and servers. **Chat line** means that one line in a terminal downloads the model and starts a chat. **Made in** is where the maker has its main office. It is empty when we could not confirm it.
 
@@ -14,6 +14,7 @@
 | [ALBERT Large v2](https://mindyard.threeum.cloud/library/albert-large-v2/) | Google | USA | Understands text, for sorting, tagging and search. It does not chat. | 74 MB, full set |  | Apache 2.0 |
 | [All MiniLM](https://mindyard.threeum.cloud/library/all-minilm/) | Sentence Transformers | EU | Turns text into numbers, so an app can search by meaning. | 92 MB, full set |  | Apache 2.0 |
 | [All mpnet Base v2](https://mindyard.threeum.cloud/library/all-mpnet-base-v2/) | Sentence Transformers | EU | Turns text into numbers, so your tools can search by meaning. | 439 MB, full set |  | Apache 2.0 |
+| [all-MiniLM L12](https://mindyard.threeum.cloud/library/all-minilm-l12/) | Sentence Transformers | EU | Turns text into numbers, so your tools can search by meaning. Very small. | 134 MB, full set |  | Apache 2.0 |
 | [Allam](https://mindyard.threeum.cloud/library/allam/) | ALLaM | Elsewhere | Chats and writes. | 3.5 GB | ✓ | Apache 2.0 (card metadata) |
 | [Allegro](https://mindyard.threeum.cloud/library/allegro/) | Rhymes AI |  | Makes short video clips from words. | 25.3 GB, full set |  | Apache 2.0 |
 | [Alpamayo 1 10B](https://mindyard.threeum.cloud/library/alpamayo-1-10b/) | NVIDIA | USA | Plans a path for self-driving research and says why. The first one. | 22.2 GB, full set |  | OpenMDW 1.1 |
@@ -23,6 +24,10 @@
 | [AmphionLive 1.0 1.7B](https://mindyard.threeum.cloud/library/amphionlive-1.0-1.7b/) | AmphionLive | China | Talks with you out loud, and you can cut in while it speaks. | 3.8 GB, full set |  | Apache 2.0 |
 | [AmphionLive 1.0 9B](https://mindyard.threeum.cloud/library/amphionlive-1.0-9b/) | AmphionLive | China | Talks with you out loud, and you can cut in while it speaks. The big one. | 18.4 GB, full set |  | Apache 2.0 |
 | [Apertus](https://mindyard.threeum.cloud/library/apertus/) | Apertus | Elsewhere | Fully open multilingual models with open data and training recipes. | 35.5 GB | ✓ | Apache 2.0 |
+| [Apertus 70B Base](https://mindyard.threeum.cloud/library/apertus-70b-base/) | Swiss AI | Elsewhere | A base model, the starting point for your own training. It continues text and does not chat. | 141.2 GB, full set |  | Apache 2.0 |
+| [Apertus 8B Base](https://mindyard.threeum.cloud/library/apertus-8b-base/) | Swiss AI | Elsewhere | A base model, the starting point for your own training. It continues text and does not chat. | 16.1 GB, full set |  | Apache 2.0 |
+| [Apertus 8B Instruct](https://mindyard.threeum.cloud/library/apertus-8b-instruct/) | Swiss AI | Elsewhere | Fully open model from Switzerland, for more than 1,000 languages. | 4.2 GB | ✓ | Apache 2.0 |
+| [Apriel 1.5 15B Thinker](https://mindyard.threeum.cloud/library/apriel-1.5-15b-thinker/) | ServiceNow | USA | Reads pictures and thinks step by step before it answers. | 7.1 GB |  | MIT |
 | [Arcee Agent](https://mindyard.threeum.cloud/library/arcee-agent/) | Arcee AI | USA | Chats and writes, and works with tools. | 15.2 GB, full set |  | Apache 2.0 |
 | [Arcee Lite](https://mindyard.threeum.cloud/library/arcee-lite/) | Arcee AI | USA | Chats and writes. | 980 MB | ✓ | Apache 2.0 |
 | [Arcee Nova](https://mindyard.threeum.cloud/library/arcee-nova/) | Arcee AI | USA | Chats and writes. | 37.7 GB | ✓ | Tongyi Qianwen License (Qwen2-72B base; HF tag 'other') |
@@ -63,7 +68,9 @@
 | [Chronos 2](https://mindyard.threeum.cloud/library/chronos-2/) | Amazon | USA | Looks at past numbers and guesses what comes next. The version before. | 478 MB, full set |  | Apache 2.0 |
 | [Chronos 3 Base](https://mindyard.threeum.cloud/library/chronos-3-base/) | Amazon | USA | Looks at past numbers, such as sales, and guesses what comes next. | 947 MB, full set |  | Apache 2.0 |
 | [Clef](https://mindyard.threeum.cloud/library/clef/) | Cloudflare | USA | Picks from a list of choices, for sorting and routing. | 19.5 GB |  | Apache 2.0 |
+| [Clef 2](https://mindyard.threeum.cloud/library/clef-2/) | Cloudflare | USA | Picks from a list of choices, from text, pictures or video. | 33.0 GB |  | Apache 2.0 |
 | [Clef Flash](https://mindyard.threeum.cloud/library/clef-flash/) | Cloudflare | USA | Picks from a list of choices, for sorting and routing. | 6.7 GB |  | Apache 2.0 |
+| [Clef Omni](https://mindyard.threeum.cloud/library/clef-omni/) | Cloudflare | USA | Picks from a list of choices, from text, pictures, sound or video. | 70.8 GB, full set |  | Apache 2.0 |
 | [CLIP ViT H 14](https://mindyard.threeum.cloud/library/clip-vit-h-14-laion2b-s32b-b79k/) | LAION | EU | Matches pictures with words. It does not chat. | 7.9 GB, full set |  | MIT |
 | [CodeBooga](https://mindyard.threeum.cloud/library/codebooga/) | oobabooga |  | Writes and explains code. | 67.5 GB, full set |  | Llama 2 Community License |
 | [CodeGeeX 4](https://mindyard.threeum.cloud/library/codegeex4/) | Z.ai | China | Writes and explains code. | 6.3 GB | ✓ | CodeGeeX4 / GLM-4 License |
@@ -72,6 +79,7 @@
 | [CodeQwen](https://mindyard.threeum.cloud/library/codeqwen/) | Alibaba | China | Writes and explains code. | 3.8 GB | ✓ | Tongyi Qianwen License |
 | [Cogito](https://mindyard.threeum.cloud/library/cogito/) | Deep Cogito | USA | Chats and writes, and works with tools. | 1.9 GB | ✓ | Llama 3.2 / Llama 3.1 (3b, 8b, 70b); Apache 2.0 (14b, 32b) |
 | [Cogito 2.1](https://mindyard.threeum.cloud/library/cogito-2.1/) | Deep Cogito | USA | Chats and writes. | 1342.1 GB, full set |  | MIT |
+| [Cogito v2 Preview 671B](https://mindyard.threeum.cloud/library/cogito-v2-preview-671b/) | Deep Cogito | USA | Answers at once or thinks first, as you choose. For servers. | 319.8 GB | ✓ | MIT |
 | [CogVideoX 1.5 5B](https://mindyard.threeum.cloud/library/cogvideox-1.5-5b/) | Z.ai | China | Makes longer and sharper clips from words. | 31.1 GB, full set |  | CogVideoX license |
 | [CogVideoX 1.5 5B Picture to Video](https://mindyard.threeum.cloud/library/cogvideox-1.5-5b-picture-to-video/) | Z.ai | China | Makes a picture move, longer and sharper. | 31.1 GB, full set |  | CogVideoX license |
 | [CogVideoX 2B](https://mindyard.threeum.cloud/library/cogvideox-2b/) | Z.ai | China | An early open video model. Makes short clips from words. | 13.8 GB, full set |  | Apache 2.0 |
@@ -110,7 +118,9 @@
 | [DeepSeek R1](https://mindyard.threeum.cloud/library/deepseek-r1/) | DeepSeek | China | Thinks before it answers, for harder questions. Works with tools. | 924 MB | ✓ | MIT (Qwen distills: Apache 2.0 base; Llama distills: Llama 3.1/3.3 base) |
 | [DeepSeek R1 0528](https://mindyard.threeum.cloud/library/deepseek-r1-0528/) | DeepSeek | China | The stronger update of the famous R1. Thinks step by step before it answers. | 319.8 GB | ✓ | MIT |
 | [DeepSeek R1 0528 Qwen3 8B](https://mindyard.threeum.cloud/library/deepseek-r1-0528-qwen3-8b/) | DeepSeek | China | R1 thinking in a size that runs on a home computer. | 4.1 GB | ✓ | MIT |
+| [DeepSeek R1 Distill Llama 8B](https://mindyard.threeum.cloud/library/deepseek-r1-distill-llama-8b/) | DeepSeek | China | R1 thinking in a size that runs on a home computer. Built on Llama 3.1. | 4.0 GB | ✓ | MIT, and the Llama 3.1 license of the model it is built on |
 | [DeepSeek R1 Zero](https://mindyard.threeum.cloud/library/deepseek-r1-zero/) | DeepSeek | China | Thinks step by step before it answers. | 319.2 GB | ✓ | MIT |
+| [DeepSeek TNG R1T2 Chimera](https://mindyard.threeum.cloud/library/deepseek-tng-r1t2-chimera/) | TNG | EU | Three DeepSeek models joined into one by TNG in Germany. Thinks before it answers. | 319.8 GB | ✓ | MIT |
 | [DeepSeek V2](https://mindyard.threeum.cloud/library/deepseek-v2/) | DeepSeek | China | Chats and writes. | 31.4 GB, full set |  | DeepSeek License v1.0 |
 | [DeepSeek V2 0628](https://mindyard.threeum.cloud/library/deepseek-v2-0628/) | DeepSeek | China | The June 2024 update of V2. Chats and writes. | 112.7 GB | ✓ | DeepSeek license |
 | [DeepSeek V2 Lite Base](https://mindyard.threeum.cloud/library/deepseek-v2-lite-base/) | DeepSeek | China | A base model, the starting point for your own training. It continues text and does not chat. | 31.4 GB, full set |  | DeepSeek license |
@@ -131,6 +141,7 @@
 | [DeepSeek V4 Flash Base](https://mindyard.threeum.cloud/library/deepseek-v4-flash-base/) | DeepSeek | China | A base model, the starting point for your own training. It continues text and does not chat. | 294.7 GB, full set |  | MIT |
 | [DeepSeek V4 Flash Vision Exp](https://mindyard.threeum.cloud/library/deepseek-v4-flash-vision-exp/) | DeepSeek | China | A test version of V4 Flash that can read pictures. | 167.8 GB, full set |  | MIT |
 | [DeepSeek V4 Pro](https://mindyard.threeum.cloud/library/deepseek-v4-pro/) | DeepSeek | China | A very large reasoning model for code, maths and step-by-step work. | 892.8 GB, full set |  | MIT |
+| [DeepSeek V4 Pro April](https://mindyard.threeum.cloud/library/deepseek-v4-pro-april/) | DeepSeek | China | The first V4 Pro. Thinks before it answers and works with tools. | 864.7 GB, full set |  | MIT |
 | [DeepSeek V4 Pro Base](https://mindyard.threeum.cloud/library/deepseek-v4-pro-base/) | DeepSeek | China | A base model, the starting point for your own training. It continues text and does not chat. | 1606.1 GB, full set |  | MIT |
 | [DeepSeek V4.1 Flash](https://mindyard.threeum.cloud/library/deepseek-v4.1-flash/) | DeepSeek | China | Quick answers at low cost, with images and tools. | 510.3 GB, full set |  | MIT |
 | [DeepSeek V4.1 Flash 1017](https://mindyard.threeum.cloud/library/deepseek-v4.1-flash-1017/) | DeepSeek | China | The October version of V4.1 Flash. Chats, reads pictures and works with tools. | 510.3 GB, full set |  | MIT |
@@ -162,6 +173,7 @@
 | [DistilBERT Base Uncased](https://mindyard.threeum.cloud/library/distilbert-base-uncased/) | Hugging Face | USA | Understands text, for sorting, tagging and search. It does not chat. | 269 MB, full set |  | Apache 2.0 |
 | [DistilGPT-2](https://mindyard.threeum.cloud/library/distilgpt2/) | Hugging Face | USA | An early open language model. It continues text and does not chat. | 356 MB, full set |  | Apache 2.0 |
 | [DistilRoBERTa Base](https://mindyard.threeum.cloud/library/distilroberta-base/) | Hugging Face | USA | Understands text, for sorting, tagging and search. It does not chat. | 334 MB, full set |  | Apache 2.0 |
+| [dots.llm1 Instruct](https://mindyard.threeum.cloud/library/dots.llm1-instruct/) | dots studio | China | Chats and writes in Chinese and English. A large model, for servers. | 73.8 GB | ✓ | MIT |
 | [dots.scribe mini](https://mindyard.threeum.cloud/library/dots.scribe-mini/) | dots studio | China | Writes down meetings and marks who spoke when. English and Mandarin. | 4.7 GB, full set |  | Apache 2.0 |
 | [DPT Large](https://mindyard.threeum.cloud/library/dpt-large/) | Intel | USA | Tells how far away things are in a picture. It does not chat. | 1.4 GB, full set |  | Apache 2.0 |
 | [DuckDB NSQL](https://mindyard.threeum.cloud/library/duckdb-nsql/) | MotherDuck | USA | Turns a question into a database query. | 13.5 GB, full set |  | Llama 2 Community License |
@@ -172,8 +184,14 @@
 | [EmbeddingGemma](https://mindyard.threeum.cloud/library/embeddinggemma/) | Google | USA, UK | Turns text into numbers, so an app can search by meaning. | 278 MB |  | Gemma Terms of Use |
 | [EmbeddingGemma 2](https://mindyard.threeum.cloud/library/embeddinggemma-2/) | Google | USA, UK | Turns text, images and sound into vectors for search. | 1.5 GB, full set |  | Apache 2.0 |
 | [Ergo](https://mindyard.threeum.cloud/library/ergo/) | Amazon | USA | Thinks before it answers, for harder questions. Works with tools. | 626.1 GB, full set |  | Amazon Ergo Open-Weights License |
+| [ERNIE 4.5 0.3B](https://mindyard.threeum.cloud/library/ernie-4.5-0.3b/) | Baidu | China | Chats and writes in Chinese and English. | 213 MB | ✓ | Apache 2.0 |
+| [ERNIE 4.5 21B A3B](https://mindyard.threeum.cloud/library/ernie-4.5-21b-a3b/) | Baidu | China | Chats and writes in Chinese and English. | 10.5 GB | ✓ | Apache 2.0 |
 | [ERNIE 4.5 21B A3B Thinking](https://mindyard.threeum.cloud/library/ernie-4.5-21b-a3b-thinking/) | Baidu | China | Thinks step by step before it answers. | 10.5 GB | ✓ | Apache 2.0 |
+| [ERNIE 4.5 300B A47B](https://mindyard.threeum.cloud/library/ernie-4.5-300b-a47b/) | Baidu | China | Chats and writes in Chinese and English. | 142.6 GB | ✓ | Apache 2.0 |
+| [ERNIE 4.5 VL 28B A3B](https://mindyard.threeum.cloud/library/ernie-4.5-vl-28b-a3b/) | Baidu | China | Chats and reads pictures, in Chinese and English. | 58.8 GB, full set |  | Apache 2.0 |
 | [ERNIE 5.5 Flash Preview](https://mindyard.threeum.cloud/library/ernie-5.5-flash-preview/) | Baidu | China | Thinks before it answers, for harder questions. Works with tools. | 165.9 GB, full set |  | Apache 2.0 |
+| [ERNIE Image](https://mindyard.threeum.cloud/library/ernie-image/) | Baidu | China | Makes pictures from words. | 31.6 GB, full set |  | Apache 2.0 |
+| [ERNIE Image Turbo](https://mindyard.threeum.cloud/library/ernie-image-turbo/) | Baidu | China | Makes pictures from words in a few quick steps. | 31.6 GB, full set |  | Apache 2.0 |
 | [Eurollm](https://mindyard.threeum.cloud/library/eurollm/) | EuroLLM | EU | Multilingual open models covering the official languages of the European Union. | 11.1 GB | ✓ | Apache 2.0 |
 | [Falcon](https://mindyard.threeum.cloud/library/falcon/) | TII | Elsewhere | Chats and writes. | 14.4 GB, full set |  | Apache 2.0 (7b, 40b); Falcon-180B TII License (180b) |
 | [Falcon 2](https://mindyard.threeum.cloud/library/falcon2/) | TII | Elsewhere | Chats and writes. | 22.2 GB, full set |  | TII Falcon License 2.0 |
@@ -192,6 +210,7 @@
 | [Flint](https://mindyard.threeum.cloud/library/flint/) | Flint | USA | Thinks before it answers, for harder questions. Works with tools. | 23.4 GB | ✓ | Apache 2.0 |
 | [Flint 1.1](https://mindyard.threeum.cloud/library/flint-1.1/) | Flint | USA | Thinks before it answers, for harder questions. Works with tools. | 23.4 GB | ✓ | Apache 2.0 |
 | [FLUX.2 klein 4B](https://mindyard.threeum.cloud/library/flux.2-klein-4b/) | Black Forest Labs | EU | Makes and changes pictures, very fast. | 16.0 GB, full set |  | Apache 2.0 |
+| [FLUX.2 klein Base 4B](https://mindyard.threeum.cloud/library/flux.2-klein-base-4b/) | Black Forest Labs | EU | Makes and changes pictures. The starting point for your own style. | 16.0 GB, full set |  | Apache 2.0 |
 | [FunctionGemma](https://mindyard.threeum.cloud/library/functiongemma/) | Google | USA, UK | Turns a request into the right tool call. | 242 MB |  | Gemma Terms of Use |
 | [Gaia](https://mindyard.threeum.cloud/library/gaia/) | GAIA | Elsewhere | An open Brazilian Portuguese model. | 8.6 GB, full set |  | Gemma Terms of Use |
 | [Gemma](https://mindyard.threeum.cloud/library/gemma/) | Google | USA, UK | Chats and writes. | 2.7 GB | ✓ | Gemma Terms of Use |
@@ -199,6 +218,11 @@
 | [Gemma 3](https://mindyard.threeum.cloud/library/gemma3/) | Google | USA, UK | Chats and reads pictures. | 242 MB | ✓ | Gemma Terms of Use |
 | [Gemma 3n](https://mindyard.threeum.cloud/library/gemma3n/) | Google | USA, UK | Chats and reads pictures. | 2.5 GB | ✓ | Gemma Terms of Use |
 | [Gemma 4](https://mindyard.threeum.cloud/library/gemma4/) | Google | USA, UK | Small, efficient models that see, hear and use tools. | 2.8 GB | ✓ | Apache 2.0 |
+| [Gemma 4 12B Base](https://mindyard.threeum.cloud/library/gemma-4-12b-base/) | Google | USA, UK | A base model that also takes pictures, the starting point for your own training. It does not chat. | 12.7 GB |  | Apache 2.0 |
+| [Gemma 4 26B A4B Base](https://mindyard.threeum.cloud/library/gemma-4-26b-a4b-base/) | Google | USA, UK | A base model that also takes pictures, the starting point for your own training. It does not chat. | 26.9 GB |  | Apache 2.0 |
+| [Gemma 4 31B Base](https://mindyard.threeum.cloud/library/gemma-4-31b-base/) | Google | USA, UK | A base model that also takes pictures, the starting point for your own training. It does not chat. | 32.6 GB |  | Apache 2.0 |
+| [Gemma 4 E2B Base](https://mindyard.threeum.cloud/library/gemma-4-e2b-base/) | Google | USA, UK | A base model that also takes pictures, the starting point for your own training. It does not chat. | 5.0 GB |  | Apache 2.0 |
+| [Gemma 4 E4B Base](https://mindyard.threeum.cloud/library/gemma-4-e4b-base/) | Google | USA, UK | A base model that also takes pictures, the starting point for your own training. It does not chat. | 8.0 GB |  | Apache 2.0 |
 | [Gemma Sea Lion](https://mindyard.threeum.cloud/library/gemma-sea-lion/) | AI Singapore | Elsewhere | Chats and reads pictures, and works with tools. | 16.5 GB | ✓ | MIT (per card), Gemma 3 base |
 | [GIT Base](https://mindyard.threeum.cloud/library/git-base/) | Microsoft | USA | Writes a caption for a picture. It does not chat. | 707 MB, full set |  | MIT |
 | [GLiNER2 Privacy Filter](https://mindyard.threeum.cloud/library/gliner2-privacy-filter/) | Fastino | USA | Finds 42 kinds of private data in text, in 7 languages. | 1.2 GB, full set |  | Apache 2.0 |
@@ -216,10 +240,13 @@
 | [GLM 4.5 Base](https://mindyard.threeum.cloud/library/glm-4.5-base/) | Z.ai | China | A base model, the starting point for your own training. It continues text and does not chat. | 716.7 GB, full set |  | MIT |
 | [GLM 4.5V](https://mindyard.threeum.cloud/library/glm-4.5v/) | Z.ai | China | Chats and reads pictures. A very large model, for servers. | 63.6 GB |  | MIT |
 | [GLM 4.6](https://mindyard.threeum.cloud/library/glm-4.6/) | Z.ai | China | A very large model, for servers. | 170.6 GB | ✓ | MIT |
+| [GLM 4.6 REAP 268B A32B](https://mindyard.threeum.cloud/library/glm-4.6-reap-268b-a32b/) | Cerebras | USA | GLM 4.6 made smaller by Cerebras. Codes and works with tools. For servers. | 128.7 GB | ✓ | MIT |
 | [GLM 4.6V](https://mindyard.threeum.cloud/library/glm-4.6v/) | Z.ai | China | Chats and reads pictures, and works with tools. | 70.4 GB | ✓ | MIT |
 | [GLM 4.6V Flash](https://mindyard.threeum.cloud/library/glm-4.6v-flash/) | Z.ai | China | Chats and reads pictures. | 5.0 GB |  | MIT |
 | [GLM 4.7](https://mindyard.threeum.cloud/library/glm-4.7/) | Z.ai | China | Thinks before it answers, for harder questions. Works with tools. | 716.7 GB, full set |  | MIT |
 | [GLM 4.7 Flash](https://mindyard.threeum.cloud/library/glm-4.7-flash/) | Z.ai | China | Thinks before it answers, for harder questions. Works with tools. | 14.6 GB | ✓ | MIT |
+| [GLM 4.7 Flash REAP 23B A3B](https://mindyard.threeum.cloud/library/glm-4.7-flash-reap-23b-a3b/) | Cerebras | USA | GLM 4.7 Flash made a quarter smaller by Cerebras. Codes and works with tools. | 11.3 GB | ✓ | MIT |
+| [GLM 4.7 REAP 218B A32B](https://mindyard.threeum.cloud/library/glm-4.7-reap-218b-a32b/) | Cerebras | USA | GLM 4.7 made smaller by Cerebras. Codes and works with tools. For servers. | 104.8 GB | ✓ | MIT |
 | [GLM 4V 9B](https://mindyard.threeum.cloud/library/glm-4v-9b/) | Z.ai | China | Chats and reads pictures. The first GLM 4 that could see. | 27.8 GB, full set |  | GLM-4 license |
 | [GLM 5](https://mindyard.threeum.cloud/library/glm-5/) | Z.ai | China | A very large model, for servers. | 360.3 GB | ✓ | MIT |
 | [GLM 5.1](https://mindyard.threeum.cloud/library/glm-5.1/) | Z.ai | China | Thinks before it answers, for harder questions. Works with tools. | 1507.8 GB, full set |  | MIT |
@@ -257,7 +284,20 @@
 | [Granite 3.2 Vision](https://mindyard.threeum.cloud/library/granite3.2-vision/) | IBM | USA | Chats and reads pictures, and works with tools. | 6.0 GB, full set |  | Apache 2.0 |
 | [Granite 3.3](https://mindyard.threeum.cloud/library/granite3.3/) | IBM | USA | Chats and writes, and works with tools. | 1.3 GB | ✓ | Apache 2.0 |
 | [Granite 4](https://mindyard.threeum.cloud/library/granite4/) | IBM | USA | Chats and writes, and works with tools. | 208 MB | ✓ | Apache 2.0 |
+| [Granite 4.0 1B Base](https://mindyard.threeum.cloud/library/granite-4.0-1b-base/) | IBM | USA | A base model, the starting point for your own training. It continues text and does not chat. | 860 MB |  | Apache 2.0 |
 | [Granite 4.0 1B Speech](https://mindyard.threeum.cloud/library/granite-4.0-1b-speech/) | IBM | USA | Turns speech into text. | 4.6 GB, full set |  | Apache 2.0 |
+| [Granite 4.0 350M Base](https://mindyard.threeum.cloud/library/granite-4.0-350m-base/) | IBM | USA | A base model, the starting point for your own training. It continues text and does not chat. | 208 MB |  | Apache 2.0 |
+| [Granite 4.0 H 1B](https://mindyard.threeum.cloud/library/granite-4.0-h-1b/) | IBM | USA | Chats and works with tools. Made to use less memory on long texts. | 732 MB | ✓ | Apache 2.0 |
+| [Granite 4.0 H 1B Base](https://mindyard.threeum.cloud/library/granite-4.0-h-1b-base/) | IBM | USA | A base model, the starting point for your own training. It continues text and does not chat. | 732 MB |  | Apache 2.0 |
+| [Granite 4.0 H 350M](https://mindyard.threeum.cloud/library/granite-4.0-h-350m/) | IBM | USA | Chats and works with tools. Made to use less memory on long texts. | 189 MB | ✓ | Apache 2.0 |
+| [Granite 4.0 H 350M Base](https://mindyard.threeum.cloud/library/granite-4.0-h-350m-base/) | IBM | USA | A base model, the starting point for your own training. It continues text and does not chat. | 189 MB |  | Apache 2.0 |
+| [Granite 4.0 H Micro](https://mindyard.threeum.cloud/library/granite-4.0-h-micro/) | IBM | USA | Chats and works with tools. Made to use less memory on long texts. | 1.6 GB | ✓ | Apache 2.0 |
+| [Granite 4.0 H Micro Base](https://mindyard.threeum.cloud/library/granite-4.0-h-micro-base/) | IBM | USA | A base model, the starting point for your own training. It continues text and does not chat. | 1.6 GB |  | Apache 2.0 |
+| [Granite 4.0 H Small](https://mindyard.threeum.cloud/library/granite-4.0-h-small/) | IBM | USA | Chats and works with tools. Made to use less memory on long texts. | 15.4 GB | ✓ | Apache 2.0 |
+| [Granite 4.0 H Small Base](https://mindyard.threeum.cloud/library/granite-4.0-h-small-base/) | IBM | USA | A base model, the starting point for your own training. It continues text and does not chat. | 15.4 GB |  | Apache 2.0 |
+| [Granite 4.0 H Tiny](https://mindyard.threeum.cloud/library/granite-4.0-h-tiny/) | IBM | USA | Chats and works with tools. Made to use less memory on long texts. | 3.4 GB | ✓ | Apache 2.0 |
+| [Granite 4.0 H Tiny Base](https://mindyard.threeum.cloud/library/granite-4.0-h-tiny-base/) | IBM | USA | A base model, the starting point for your own training. It continues text and does not chat. | 3.4 GB |  | Apache 2.0 |
+| [Granite 4.0 Micro Base](https://mindyard.threeum.cloud/library/granite-4.0-micro-base/) | IBM | USA | A base model, the starting point for your own training. It continues text and does not chat. | 1.7 GB |  | Apache 2.0 |
 | [Granite 4.1](https://mindyard.threeum.cloud/library/granite4.1/) | IBM | USA | Chats and writes, and works with tools. | 1.7 GB | ✓ | Apache 2.0 |
 | [Granite 4.1 Guardian](https://mindyard.threeum.cloud/library/granite4.1-guardian/) | IBM | USA | Checks text for unsafe content. | 4.2 GB |  | Apache 2.0 |
 | [Granite 4.2](https://mindyard.threeum.cloud/library/granite4.2/) | IBM | USA | Business-ready models for documents, tools and workflows. | 1.8 GB | ✓ | Apache 2.0 |
@@ -291,13 +331,28 @@
 | [InstructPix2Pix](https://mindyard.threeum.cloud/library/instructpix2pix/) | Tim Brooks | USA | One of the first models that changed a picture from a written request. | 5.5 GB, full set |  | MIT |
 | [INTELLECT 3.1](https://mindyard.threeum.cloud/library/intellect-3.1/) | Prime Intellect | USA | Chats and writes. | 213.7 GB, full set |  | MIT |
 | [INTELLECT 4](https://mindyard.threeum.cloud/library/intellect-4/) | Prime Intellect | USA | Thinks before it answers, for harder questions. Works with tools. | 296.3 GB, full set |  | MIT |
+| [INTELLECT-2](https://mindyard.threeum.cloud/library/intellect-2/) | Prime Intellect | USA | Thinks before it answers. Trained by volunteers with computers around the world. | 15.9 GB | ✓ | Apache 2.0 |
 | [InternLM 2](https://mindyard.threeum.cloud/library/internlm2/) | Shanghai AI Laboratory | China | Chats and writes. | 15.5 GB, full set |  | InternLM weights license (code Apache 2.0) |
+| [InternVL3 14B](https://mindyard.threeum.cloud/library/internvl3-14b/) | Shanghai AI Lab | China | Chats and reads pictures, pages and charts. | 30.2 GB, full set |  | MIT and Apache 2.0 |
+| [InternVL3 14B Instruct](https://mindyard.threeum.cloud/library/internvl3-14b-instruct/) | Shanghai AI Lab | China | Chats and reads pictures. The step before the final InternVL3. | 9.0 GB |  | MIT and Apache 2.0 |
+| [InternVL3 1B](https://mindyard.threeum.cloud/library/internvl3-1b/) | Shanghai AI Lab | China | Chats and reads pictures, pages and charts. | 1.9 GB, full set |  | MIT and Apache 2.0 |
+| [InternVL3 1B Instruct](https://mindyard.threeum.cloud/library/internvl3-1b-instruct/) | Shanghai AI Lab | China | Chats and reads pictures. The step before the final InternVL3. | 675 MB |  | MIT and Apache 2.0 |
+| [InternVL3 2B](https://mindyard.threeum.cloud/library/internvl3-2b/) | Shanghai AI Lab | China | Chats and reads pictures, pages and charts. | 4.2 GB, full set |  | MIT and Apache 2.0 |
+| [InternVL3 2B Instruct](https://mindyard.threeum.cloud/library/internvl3-2b-instruct/) | Shanghai AI Lab | China | Chats and reads pictures. The step before the final InternVL3. | 1.1 GB |  | MIT and Apache 2.0 |
+| [InternVL3 38B](https://mindyard.threeum.cloud/library/internvl3-38b/) | Shanghai AI Lab | China | Chats and reads pictures, pages and charts. | 76.8 GB, full set |  | MIT and Apache 2.0 |
+| [InternVL3 38B Instruct](https://mindyard.threeum.cloud/library/internvl3-38b-instruct/) | Shanghai AI Lab | China | Chats and reads pictures. The step before the final InternVL3. | 76.8 GB, full set |  | MIT and Apache 2.0 |
+| [InternVL3 8B](https://mindyard.threeum.cloud/library/internvl3-8b/) | Shanghai AI Lab | China | Chats and reads pictures, pages and charts. | 15.9 GB, full set |  | MIT and Apache 2.0 |
+| [InternVL3 8B Instruct](https://mindyard.threeum.cloud/library/internvl3-8b-instruct/) | Shanghai AI Lab | China | Chats and reads pictures. The step before the final InternVL3. | 4.7 GB |  | MIT and Apache 2.0 |
 | [Jais 3](https://mindyard.threeum.cloud/library/jais-3/) | Jais | Elsewhere | Open Arabic and English models for chat and reasoning. | 69.6 GB, full set |  | Apache 2.0 |
 | [Jamba 2](https://mindyard.threeum.cloud/library/jamba2/) | AI21 Labs | Elsewhere | Hybrid open models for long context and tools. | 23.5 GB | ✓ | Apache 2.0 |
 | [Jamba v0.1](https://mindyard.threeum.cloud/library/jamba-v0.1/) | AI21 Labs | Elsewhere | A base model, the starting point for your own training. It continues text and does not chat. | 103.2 GB, full set |  | Apache 2.0 |
+| [Jan nano](https://mindyard.threeum.cloud/library/jan-nano/) | Menlo Research | Elsewhere | A small model made to search and look things up with tools. | 2.1 GB | ✓ | Apache 2.0 |
+| [Jan nano 128k](https://mindyard.threeum.cloud/library/jan-nano-128k/) | Menlo Research | Elsewhere | Jan nano for much longer texts. Made to search and look things up with tools. | 2.1 GB | ✓ | Apache 2.0 |
 | [Janus 1.3B](https://mindyard.threeum.cloud/library/janus-1.3b/) | DeepSeek | China | The first Janus. Reads pictures and makes them. | 4.2 GB, full set |  | DeepSeek license |
 | [Janus Pro 1B](https://mindyard.threeum.cloud/library/janus-pro-1b/) | DeepSeek | China | Reads pictures and makes them. The small one. | 4.2 GB, full set |  | DeepSeek license |
 | [Janus Pro 7B](https://mindyard.threeum.cloud/library/janus-pro-7b/) | DeepSeek | China | Reads pictures and makes them, in one model. | 14.8 GB, full set |  | DeepSeek license |
+| [JanusCoder 14B](https://mindyard.threeum.cloud/library/januscoder-14b/) | Shanghai AI Lab | China | Writes code for screens and web pages. | 7.3 GB | ✓ | Apache 2.0 |
+| [JanusCoder 8B](https://mindyard.threeum.cloud/library/januscoder-8b/) | Shanghai AI Lab | China | Writes code for screens and web pages. | 4.1 GB | ✓ | Apache 2.0 |
 | [JanusFlow 1.3B](https://mindyard.threeum.cloud/library/janusflow-1.3b/) | DeepSeek | China | An early model that reads pictures and makes them. | 4.1 GB, full set |  | DeepSeek license |
 | [Jina Embeddings v2 Base Code](https://mindyard.threeum.cloud/library/jina-embeddings-v2-base-code/) | Jina AI | EU | Turns text into numbers, so your tools can search by meaning. | 173 MB |  | Apache 2.0 |
 | [Jina Embeddings v2 Base English](https://mindyard.threeum.cloud/library/jina-embeddings-v2-base-en/) | Jina AI | EU | Turns text into numbers, so your tools can search by meaning. | 146 MB |  | Apache 2.0 |
@@ -343,6 +398,7 @@
 | [LightOnOCR 2 1B](https://mindyard.threeum.cloud/library/lightonocr-2-1b/) | LightOn | EU | Reads text out of pictures and scans. | 2.0 GB, full set |  | Apache 2.0 |
 | [Ling 1T](https://mindyard.threeum.cloud/library/ling-1t/) | inclusionAI | China | A very large model, for servers. | 477.1 GB | ✓ | MIT |
 | [Ling 3.0 Tiny](https://mindyard.threeum.cloud/library/ling-3.0-tiny/) | inclusionAI | China | Chats and writes. | 3.8 GB | ✓ | MIT |
+| [Ling 3.1 Flash](https://mindyard.threeum.cloud/library/ling-3.1-flash/) | inclusionAI | China | Chats, codes and works with tools on very long texts. For very large computers. | 275.1 GB | ✓ | MIT |
 | [Ling 3.2 air](https://mindyard.threeum.cloud/library/ling-3.2-air/) | inclusionAI | China | Chats and reads pictures, and works with tools. | 129.3 GB, full set |  | MIT |
 | [Ling 3.2 flash](https://mindyard.threeum.cloud/library/ling-3.2-flash/) | inclusionAI | China | Chats and reads pictures, and works with tools. | 574.7 GB, full set |  | MIT |
 | [LingSante 3.1 air VL](https://mindyard.threeum.cloud/library/lingsante-3.1-air-vl/) | inclusionAI | China | Chats and reads pictures, and works with tools. | 249.7 GB, full set |  | MIT |
@@ -367,7 +423,9 @@
 | [Magenta RealTime 3](https://mindyard.threeum.cloud/library/magenta-realtime-3/) | Google | USA | Plays music live while you steer it. | 13.7 GB, full set |  | CC BY 4.0 |
 | [Magicoder](https://mindyard.threeum.cloud/library/magicoder/) | ISE, University of Illinois | USA | Writes and explains code. | 27.0 GB, full set |  | Llama 2 Community License |
 | [Magistral](https://mindyard.threeum.cloud/library/magistral/) | Mistral AI | EU | Thinks before it answers, for harder questions. Works with tools. | 25.1 GB | ✓ | Apache 2.0 |
+| [Magistral Small 2507](https://mindyard.threeum.cloud/library/magistral-small-2507/) | Mistral AI | EU | Thinks step by step before it answers. | 14.3 GB | ✓ | Apache 2.0 |
 | [Magistral Small 2509](https://mindyard.threeum.cloud/library/magistral-small-2509/) | Mistral AI | EU | Thinks step by step before it answers. | 14.3 GB | ✓ | Apache 2.0 |
+| [MAI DS R1](https://mindyard.threeum.cloud/library/mai-ds-r1/) | Microsoft | USA | DeepSeek R1 trained further by Microsoft, so it also answers on topics the first one blocked. | 319.5 GB | ✓ | MIT |
 | [Mamba Codestral 7B v0.1](https://mindyard.threeum.cloud/library/mamba-codestral-7b-v0.1/) | Mistral AI | EU | Writes and fixes code. | 14.6 GB, full set |  | Apache 2.0 |
 | [Marco O1](https://mindyard.threeum.cloud/library/marco-o1/) | Alibaba | China | Chats and writes. | 3.8 GB | ✓ | Apache 2.0 |
 | [Mathstral](https://mindyard.threeum.cloud/library/mathstral/) | Mistral AI | EU | Works through math problems. | 3.5 GB | ✓ | Apache 2.0 |
@@ -378,10 +436,13 @@
 | [MeloTTS English](https://mindyard.threeum.cloud/library/melotts-english/) | MyShell |  | Clear English speech in several accents. Runs without a graphics card. | 208 MB, full set |  | MIT |
 | [Meraj Mini](https://mindyard.threeum.cloud/library/meraj-mini/) | Arcee AI | USA | Chats and writes. | 15.2 GB, full set |  | Apache 2.0 |
 | [MiMo V2 Flash](https://mindyard.threeum.cloud/library/mimo-v2-flash/) | Xiaomi | China | A very large model, for servers. | 147.3 GB | ✓ | MIT |
+| [MiMo V2.5](https://mindyard.threeum.cloud/library/mimo-v2.5/) | Xiaomi | China | Works with text, pictures, video and sound, for servers. | 140.0 GB |  | MIT |
 | [MiMo V2.5 Pro](https://mindyard.threeum.cloud/library/mimo-v2.5-pro/) | Xiaomi | China | A very large model, for servers. | 459.7 GB | ✓ | MIT |
 | [MiMo V2.6](https://mindyard.threeum.cloud/library/mimo-v2.6/) | Xiaomi | China | Chats and reads pictures, and works with tools. | 9.5 GB | ✓ | MIT |
 | [MiMo V2.6 Flash](https://mindyard.threeum.cloud/library/mimo-v2.6-flash/) | Xiaomi | China | Chats and reads pictures, and works with tools. | 173.0 GB, full set |  | MIT |
+| [MiMo V2.6 Flash RL](https://mindyard.threeum.cloud/library/mimo-v2.6-flash-rl/) | Xiaomi | China | Chats, works with tools, and takes pictures, sound and video. For very large computers. | 174.8 GB, full set |  | MIT |
 | [MiMo V2.6 Pro](https://mindyard.threeum.cloud/library/mimo-v2.6-pro/) | Xiaomi | China | Chats and reads pictures, and works with tools. | 566.1 GB, full set |  | MIT |
+| [MiMo VL 7B RL](https://mindyard.threeum.cloud/library/mimo-vl-7b-rl/) | Xiaomi | China | Reads pictures and video, and thinks before it answers. | 3.9 GB |  | MIT |
 | [Minerva](https://mindyard.threeum.cloud/library/minerva/) | Minerva | EU | Open Italian and English models. | 4.5 GB | ✓ | Apache 2.0 |
 | [Ming 3.0 TTS 0.5B](https://mindyard.threeum.cloud/library/ming-3.0-tts-0.5b/) | inclusionAI | China | Expressive speech in many languages. You describe how it should sound. | 3.0 GB, full set |  | MIT |
 | [Ming Image 0.2 Design](https://mindyard.threeum.cloud/library/ming-image-0.2-design/) | inclusionAI | China | Makes posters, app screens and shop pictures from words. | 52.9 GB, full set |  | MIT |
@@ -422,6 +483,7 @@
 | [Mistral Small 4 119B](https://mindyard.threeum.cloud/library/mistral-small-4-119b-2603/) | Mistral AI | EU | Chats and reads pictures, and works with tools. | 121.0 GB, full set |  | Apache 2.0 |
 | [Mixtral](https://mindyard.threeum.cloud/library/mixtral/) | Mistral AI | EU | Chats and writes, and works with tools. | 67.8 GB | ✓ | Apache 2.0 |
 | [Mixtral 8x22B v0.1](https://mindyard.threeum.cloud/library/mixtral-8x22b-v0.1/) | Mistral AI | EU | A base model, the starting point for your own training. It continues text and does not chat. | 281.2 GB, full set |  | Apache 2.0 |
+| [Mixtral 8x7B Instruct v0.1](https://mindyard.threeum.cloud/library/mixtral-8x7b-instruct-v0.1/) | Mistral AI | EU | The famous first Mixtral that chats. | 93.4 GB, full set |  | Apache 2.0 |
 | [Mixtral 8x7B v0.1](https://mindyard.threeum.cloud/library/mixtral-8x7b-v0.1/) | Mistral AI | EU | A base model, the starting point for your own training. It continues text and does not chat. | 93.4 GB, full set |  | Apache 2.0 |
 | [ModernBERT Base](https://mindyard.threeum.cloud/library/modernbert-base/) | Answer.AI | USA | Understands text, for sorting, tagging and search. It does not chat. | 601 MB, full set |  | Apache 2.0 |
 | [ModernBERT Large](https://mindyard.threeum.cloud/library/modernbert-large/) | Answer.AI | USA | Understands text, for sorting, tagging and search. It does not chat. | 1.6 GB, full set |  | Apache 2.0 |
@@ -431,6 +493,8 @@
 | [Moonlight 16B A3B Base](https://mindyard.threeum.cloud/library/moonlight-16b-a3b-base/) | Moonshot AI | China | A base model, the starting point for your own training. It continues text and does not chat. | 31.9 GB, full set |  | MIT |
 | [MoonViT SO 400M](https://mindyard.threeum.cloud/library/moonvit-so-400m/) | Moonshot AI | China | The eyes of Kimi VL. Turns a picture into numbers for other models. | 834 MB, full set |  | MIT |
 | [Moshi](https://mindyard.threeum.cloud/library/moshi/) | Kyutai | EU | An open speech model for real-time spoken conversation. | 15.8 GB, full set |  | CC-BY 4.0 |
+| [MOSS Image Base](https://mindyard.threeum.cloud/library/moss-image-base/) | OpenMOSS | China | Makes pictures from words. The starting point for your own style. | 27.2 GB, full set |  | Apache 2.0 |
+| [MOSS Image SFT](https://mindyard.threeum.cloud/library/moss-image-sft/) | OpenMOSS | China | Makes pictures from words. You can say where text and objects go. | 27.2 GB, full set |  | Apache 2.0 |
 | [MOSS SoundEffect 2.0](https://mindyard.threeum.cloud/library/moss-soundeffect-2.0/) | OpenMOSS | China | Makes sound effects from words, such as rain or a busy street. | 11.2 GB, full set |  | Apache 2.0 |
 | [Motif 3](https://mindyard.threeum.cloud/library/motif-3/) | Motif | Elsewhere | Thinks before it answers, for harder questions. Works with tools. | 629.7 GB, full set |  | MIT |
 | [MS MARCO MiniLM L6 v2](https://mindyard.threeum.cloud/library/ms-marco-minilm-l6-v2/) | Sentence Transformers | EU | Sorts search results, best match first. It does not chat. | 92 MB, full set |  | Apache 2.0 |
@@ -449,11 +513,15 @@
 | [Nemotron 3 Nano](https://mindyard.threeum.cloud/library/nemotron-3-nano/) | NVIDIA | USA | Thinks before it answers, for harder questions. Works with tools. | 2.8 GB | ✓ | NVIDIA Open Model License |
 | [Nemotron 3 Super](https://mindyard.threeum.cloud/library/nemotron-3-super/) | NVIDIA | USA | Thinks before it answers, for harder questions. Works with tools. | 69.9 GB | ✓ | NVIDIA Nemotron Open Model License |
 | [Nemotron 3 Ultra](https://mindyard.threeum.cloud/library/nemotron-3-ultra/) | NVIDIA | USA | Thinks before it answers, for harder questions. Works with tools. | 1121.1 GB, full set |  | OpenMDW 1.1 |
+| [Nemotron 3 Ultra 550B A55B Base](https://mindyard.threeum.cloud/library/nemotron-3-ultra-550b-a55b-base/) | NVIDIA | USA | A base model, the starting point for your own training. It continues text and does not chat. | 1121.1 GB, full set |  | OpenMDW 1.1 |
 | [Nemotron 3.5 ASR Streaming 0.6B](https://mindyard.threeum.cloud/library/nemotron-3.5-asr-streaming-0.6b/) | NVIDIA | USA | Turns speech into text. | 2.6 GB, full set |  | OpenMDW 1.1 |
 | [Nemotron 3.5 Bolt](https://mindyard.threeum.cloud/library/nemotron-3.5-bolt/) | NVIDIA | USA | Works with sound and text, and reads pictures. | 5.1 GB | ✓ | OpenMDW 1.1 |
+| [Nemotron 3.5 Bolt 74B A9B](https://mindyard.threeum.cloud/library/nemotron-3.5-bolt-74b-a9b/) | NVIDIA | USA | Chats, thinks, works with tools and reads pictures. | 149.8 GB, full set |  | OpenMDW 1.1 |
+| [Nemotron 3.5 Decision 8B](https://mindyard.threeum.cloud/library/nemotron-3.5-decision-8b/) | NVIDIA | USA | Picks from a list of choices and says how sure it is. For text. | 17.0 GB, full set |  | OpenMDW 1.1 |
 | [Nemotron 3.5 Lightning](https://mindyard.threeum.cloud/library/nemotron-3.5-lightning/) | NVIDIA | USA | Fast and light. Good for agents that stay on all day. | 18.9 GB | ✓ | OpenMDW 1.1 |
 | [Nemotron 3.5 Super](https://mindyard.threeum.cloud/library/nemotron-3.5-super/) | NVIDIA | USA | A strong all-round model from a US maker, built for agents and tool use. | 72.1 GB | ✓ | OpenMDW 1.1 |
 | [Nemotron 3.5 Super VL 120B A12B](https://mindyard.threeum.cloud/library/nemotron-3.5-super-vl-120b-a12b/) | NVIDIA | USA | Chats and reads pictures, and works with tools. | 72.1 GB | ✓ | OpenMDW 1.1 |
+| [Nemotron 3.5 Transcribe 30B](https://mindyard.threeum.cloud/library/nemotron-3.5-transcribe-30b/) | NVIDIA | USA | Turns speech into text in 40 languages, for recordings up to an hour. | 67.5 GB, full set |  | OpenMDW 1.1 |
 | [Nemotron Cascade 2](https://mindyard.threeum.cloud/library/nemotron-cascade-2/) | NVIDIA | USA | Thinks before it answers, for harder questions. Works with tools. | 19.1 GB | ✓ | NVIDIA Open Model License |
 | [Nemotron Labs Cascade 3 30B A3B](https://mindyard.threeum.cloud/library/nemotron-labs-cascade-3-30b-a3b/) | NVIDIA | USA | Chats and writes. | 19.1 GB | ✓ | OpenMDW 1.1 |
 | [Nemotron Mini](https://mindyard.threeum.cloud/library/nemotron-mini/) | NVIDIA | USA | Chats and writes, and works with tools. | 2.5 GB | ✓ | NVIDIA Open Model License |
@@ -473,22 +541,30 @@
 | [NuExtract](https://mindyard.threeum.cloud/library/nuextract/) | NuMind | EU | Chats and writes. | 2.0 GB | ✓ | MIT |
 | [OLMo 1B](https://mindyard.threeum.cloud/library/olmo-1b-hf/) | Ai2 | USA | A base model, the starting point for your own training. It continues text and does not chat. | 4.7 GB, full set |  | Apache 2.0 |
 | [Olmo 2](https://mindyard.threeum.cloud/library/olmo2/) | Ai2 | USA | Chats and writes. | 3.7 GB | ✓ | Apache 2.0 |
+| [OLMo 2 1B Instruct](https://mindyard.threeum.cloud/library/olmo-2-1b-instruct/) | Ai2 | USA | Small and fully open: weights, data and training code are all public. | 779 MB | ✓ | Apache 2.0 |
+| [OLMo 2 32B Instruct](https://mindyard.threeum.cloud/library/olmo-2-32b-instruct/) | Ai2 | USA | The biggest OLMo 2. Weights, data and training code are all public. | 15.6 GB | ✓ | Apache 2.0 |
 | [Olmo 3](https://mindyard.threeum.cloud/library/olmo-3/) | Ai2 | USA | Thinks before it answers, for harder questions. Works with tools. | 3.7 GB | ✓ | Apache 2.0 |
+| [Olmo 3 32B Think](https://mindyard.threeum.cloud/library/olmo-3-32b-think/) | Ai2 | USA | Thinks step by step before it answers. Fully open, with its data. | 15.6 GB | ✓ | Apache 2.0 |
+| [Olmo 3 7B Think](https://mindyard.threeum.cloud/library/olmo-3-7b-think/) | Ai2 | USA | Thinks step by step before it answers. Fully open, with its data. | 3.7 GB | ✓ | Apache 2.0 |
 | [Olmo 3.1](https://mindyard.threeum.cloud/library/olmo-3.1/) | Ai2 | USA | A fully open model: weights, data and training code are all public. | 15.6 GB | ✓ | Apache 2.0 |
+| [Olmo 3.1 32B Think](https://mindyard.threeum.cloud/library/olmo-3.1-32b-think/) | Ai2 | USA | Thinks step by step before it answers. Fully open, with its data. | 15.6 GB | ✓ | Apache 2.0 |
 | [OLMo 7B](https://mindyard.threeum.cloud/library/olmo-7b-hf/) | Ai2 | USA | A base model, the starting point for your own training. It continues text and does not chat. | 27.6 GB, full set |  | Apache 2.0 |
 | [OLMo 7B Instruct](https://mindyard.threeum.cloud/library/olmo-7b-instruct-hf/) | Ai2 | USA | Chats and writes. One of the early open chat models. | 27.6 GB, full set |  | Apache 2.0 |
 | [OpenAI Privacy Filter](https://mindyard.threeum.cloud/library/openai-privacy-filter/) | OpenAI | USA | Finds names, phone numbers and other private data in text, so you can hide it. | 2.8 GB, full set |  | Apache 2.0 |
 | [OpenChat](https://mindyard.threeum.cloud/library/openchat/) | OpenChat | China | Chats and writes. | 14.5 GB, full set |  | Apache 2.0 |
 | [OpenCoder](https://mindyard.threeum.cloud/library/opencoder/) | INF Technology | China | Writes and explains code. | 1.3 GB | ✓ | INF Model License |
 | [OpenHermes](https://mindyard.threeum.cloud/library/openhermes/) | Nous Research | USA | Chats and writes. | 14.5 GB, full set |  | Apache 2.0 |
+| [OpenReasoning Nemotron 32B](https://mindyard.threeum.cloud/library/openreasoning-nemotron-32b/) | NVIDIA | USA | Thinks through math, code and science problems. | 15.9 GB | ✓ | CC BY 4.0 |
 | [OpenThinker](https://mindyard.threeum.cloud/library/openthinker/) | Open Thoughts | USA | Chats and writes. | 3.8 GB | ✓ | Apache 2.0 |
 | [OpenVoice V2](https://mindyard.threeum.cloud/library/openvoice-v2/) | MyShell |  | Puts the sound of one voice on speech in 6 languages. | 131 MB, full set |  | MIT |
 | [Ornith](https://mindyard.threeum.cloud/library/ornith/) | Ornith |  | Thinks before it answers, for harder questions. Works with tools. | 4.7 GB | ✓ | MIT |
+| [Ornith 1.0 397B](https://mindyard.threeum.cloud/library/ornith-1.0-397b/) | Ornith AI |  | Writes and fixes code as an agent. For servers. | 180.0 GB | ✓ | MIT |
 | [Ornith 1.5](https://mindyard.threeum.cloud/library/ornith-1.5/) | Ornith |  | Chats and reads pictures, and works with tools. | 4.9 GB | ✓ | MIT |
 | [OWL-ViT Base](https://mindyard.threeum.cloud/library/owlvit-base-patch32/) | Google | USA | Finds objects in a picture. It does not chat. | 615 MB, full set |  | Apache 2.0 |
 | [PaddleOCR VL 1.8](https://mindyard.threeum.cloud/library/paddleocr-vl-1.8/) | Baidu | China | Reads text out of pictures and scans. | 936 MB |  | Apache 2.0 |
 | [Parakeet TDT 0.6B v3](https://mindyard.threeum.cloud/library/parakeet-tdt-0.6b-v3/) | NVIDIA | USA | Turns speech into text. | 2.5 GB, full set |  | CC BY 4.0 |
 | [Parakeet Ultra](https://mindyard.threeum.cloud/library/parakeet-ultra/) | Moondream | USA | Turns speech into text in 25 languages. | 1.3 GB, full set |  | CC BY 4.0 |
+| [Paraphrase MiniLM L6](https://mindyard.threeum.cloud/library/paraphrase-minilm-l6/) | Sentence Transformers | EU | Finds sentences that mean the same thing. Very small. | 92 MB, full set |  | Apache 2.0 |
 | [Paraphrase Multilingual](https://mindyard.threeum.cloud/library/paraphrase-multilingual/) | Sentence Transformers | EU | Turns text into numbers, so an app can search by meaning. | 1.1 GB, full set |  | Apache 2.0 |
 | [Paraphrase Multilingual MiniLM L12 v2](https://mindyard.threeum.cloud/library/paraphrase-multilingual-minilm-l12-v2/) | Sentence Transformers | EU | Turns text into numbers, so your tools can search by meaning. | 500 MB, full set |  | Apache 2.0 |
 | [Parler TTS Large v1](https://mindyard.threeum.cloud/library/parler-tts-large-v1/) | Hugging Face | USA | Turns text into speech. | 9.3 GB, full set |  | Apache 2.0 |
@@ -500,17 +576,24 @@
 | [Phi 4 Mini Reasoning](https://mindyard.threeum.cloud/library/phi4-mini-reasoning/) | Microsoft | USA | Chats and writes. | 2.1 GB | ✓ | MIT |
 | [Phi 4 Reasoning](https://mindyard.threeum.cloud/library/phi4-reasoning/) | Microsoft | USA | Chats and writes. | 7.4 GB | ✓ | MIT |
 | [Phi-1](https://mindyard.threeum.cloud/library/phi-1/) | Microsoft | USA | A base model, the starting point for your own training. It continues text and does not chat. | 2.8 GB, full set |  | MIT |
+| [Phi-3 Medium 4k Instruct](https://mindyard.threeum.cloud/library/phi-3-medium-4k-instruct/) | Microsoft | USA | Chats and writes. The Phi-3 Medium for shorter texts. | 6.9 GB | ✓ | MIT |
 | [Phi-3.5 MoE Instruct](https://mindyard.threeum.cloud/library/phi-3.5-moe-instruct/) | Microsoft | USA | Chats and writes. One of the early open chat models. | 20.0 GB | ✓ | MIT |
 | [Phi-4 mini](https://mindyard.threeum.cloud/library/phi4-mini/) | Microsoft | USA | A small model that runs on almost any computer. | 2.1 GB | ✓ | MIT |
+| [Phi-4 Reasoning Plus](https://mindyard.threeum.cloud/library/phi-4-reasoning-plus/) | Microsoft | USA | Thinks longer than Phi-4 Reasoning, for harder math and science. | 7.4 GB | ✓ | MIT |
 | [Phonon](https://mindyard.threeum.cloud/library/phonon/) | Gradium | EU | Works with sound and text. | 22 MB |  | Apache 2.0 (en, 31m-en, latest); CC BY-NC 4.0 (40m-* and de/es/fr/pt/multilingual) |
 | [Phonon 31M English](https://mindyard.threeum.cloud/library/phonon-31m-english/) | Gradium | EU | Tiny voice for English that starts to speak at once. Made to run on a laptop or phone. | 104 MB, full set |  | Apache 2.0 |
 | [Pix2Struct Base](https://mindyard.threeum.cloud/library/pix2struct-base/) | Google | USA | Understands pages, forms and charts. It does not chat. | 1.1 GB, full set |  | Apache 2.0 |
 | [Pixtral 12B](https://mindyard.threeum.cloud/library/pixtral-12b-2409/) | Mistral AI | EU | Reads pictures and text. | 25.4 GB, full set |  | Apache 2.0 |
+| [Pixtral 12B Base 2409](https://mindyard.threeum.cloud/library/pixtral-12b-base-2409/) | Mistral AI | EU | A base model that also takes pictures, the starting point for your own training. It does not chat. | 25.4 GB, full set |  | Apache 2.0 |
 | [Plamo Translate](https://mindyard.threeum.cloud/library/plamo-translate/) | Preferred Networks | Elsewhere | Japanese translation models. | 4.3 GB | ✓ | PLaMo Community License |
 | [Pleias Rag](https://mindyard.threeum.cloud/library/pleias-rag/) | Pleias | EU | Small open models for retrieval-backed answers with sources. | 2.4 GB, full set |  | Apache 2.0 |
 | [Polyglot Korean 1.3B](https://mindyard.threeum.cloud/library/polyglot-ko-1.3b/) | EleutherAI | USA | An early open language model for Korean. It continues text and does not chat. | 2.8 GB, full set |  | Apache 2.0 |
 | [Poro 2](https://mindyard.threeum.cloud/library/poro-2/) | Poro | EU | Open Finnish and English models. | 16.1 GB, full set |  | Llama 3.3 Community License |
 | [PP DocLayout V3](https://mindyard.threeum.cloud/library/pp-doclayout-v3/) | PaddlePaddle | China | Finds the parts of a page: titles, tables, pictures. | 133 MB, full set |  | Apache 2.0 |
+| [pplx-decider 1.2](https://mindyard.threeum.cloud/library/pplx-decider-1.2/) | Perplexity | USA | Picks from a list of choices and says how sure it is. Answers many questions about one text at once. | 52.2 GB, full set |  | Apache 2.0 |
+| [pplx-embed 2 Context 0.6B](https://mindyard.threeum.cloud/library/pplx-embed-2-context-0.6b/) | Perplexity | USA | Turns text and pictures into numbers, so your tools can search by meaning in long documents. | 2.4 GB, full set |  | MIT |
+| [pplx-embed 2 Context 9B](https://mindyard.threeum.cloud/library/pplx-embed-2-context-9b/) | Perplexity | USA | Turns text and pictures into numbers, so your tools can search by meaning in long documents. | 33.6 GB, full set |  | MIT |
+| [pplx-embed 4B](https://mindyard.threeum.cloud/library/pplx-embed-4b/) | Perplexity | USA | Turns text into numbers, so your tools can search by meaning. | 16.1 GB, full set |  | MIT |
 | [Pythia 1.4B](https://mindyard.threeum.cloud/library/pythia-1.4b/) | EleutherAI | USA | An early open language model. It continues text and does not chat. | 2.9 GB, full set |  | Apache 2.0 |
 | [Pythia 12B](https://mindyard.threeum.cloud/library/pythia-12b/) | EleutherAI | USA | An early open language model. It continues text and does not chat. | 23.8 GB, full set |  | Apache 2.0 |
 | [Pythia 14M](https://mindyard.threeum.cloud/library/pythia-14m/) | EleutherAI | USA | An early open language model. It continues text and does not chat. | 30 MB, full set |  | Apache 2.0 |
@@ -539,12 +622,50 @@
 | [Qwen AgentWorld 35B A3B](https://mindyard.threeum.cloud/library/qwen-agentworld-35b-a3b/) | Alibaba | China | Practice ground for agents: it plays the world that an agent works in. | 16.7 GB | ✓ | Apache 2.0 |
 | [Qwen Image](https://mindyard.threeum.cloud/library/qwen-image/) | Alibaba | China | Makes pictures from words. The first Qwen Image. | 57.7 GB, full set |  | Apache 2.0 |
 | [Qwen Image 2512](https://mindyard.threeum.cloud/library/qwen-image-2512/) | Alibaba | China | Makes pictures from words. Good at writing text inside the picture. | 57.7 GB, full set |  | Apache 2.0 |
+| [Qwen Image Edit](https://mindyard.threeum.cloud/library/qwen-image-edit/) | Alibaba | China | Changes a picture when you say what to change. The first version. | 57.7 GB, full set |  | Apache 2.0 |
+| [Qwen Image Edit 2509](https://mindyard.threeum.cloud/library/qwen-image-edit-2509/) | Alibaba | China | Changes a picture when you say what to change. Can combine several pictures. | 57.7 GB, full set |  | Apache 2.0 |
 | [Qwen Image Edit 2511](https://mindyard.threeum.cloud/library/qwen-image-edit-2511/) | Alibaba | China | Changes a picture when you say what to change. | 57.7 GB, full set |  | Apache 2.0 |
+| [Qwen Image Layered](https://mindyard.threeum.cloud/library/qwen-image-layered/) | Alibaba | China | Splits a picture into layers, so you can change one part and keep the rest. | 57.7 GB, full set |  | Apache 2.0 |
+| [Qwen2 0.5B Base](https://mindyard.threeum.cloud/library/qwen2-0.5b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 1000 MB, full set |  | Apache 2.0 |
+| [Qwen2 1.5B Base](https://mindyard.threeum.cloud/library/qwen2-1.5b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 3.1 GB, full set |  | Apache 2.0 |
+| [Qwen2 7B Base](https://mindyard.threeum.cloud/library/qwen2-7b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 15.2 GB, full set |  | Apache 2.0 |
+| [Qwen2 Math 1.5B Base](https://mindyard.threeum.cloud/library/qwen2-math-1.5b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 3.1 GB, full set |  | Apache 2.0 |
+| [Qwen2 VL 2B Base](https://mindyard.threeum.cloud/library/qwen2-vl-2b-base/) | Alibaba | China | A base model that also takes pictures, the starting point for your own training. It does not chat. | 4.4 GB, full set |  | Apache 2.0 |
 | [Qwen2 VL 2B Instruct](https://mindyard.threeum.cloud/library/qwen2-vl-2b-instruct/) | Alibaba | China | Chats and reads pictures. | 986 MB |  | Apache 2.0 |
+| [Qwen2 VL 7B Base](https://mindyard.threeum.cloud/library/qwen2-vl-7b-base/) | Alibaba | China | A base model that also takes pictures, the starting point for your own training. It does not chat. | 16.6 GB, full set |  | Apache 2.0 |
 | [Qwen2 VL 7B Instruct](https://mindyard.threeum.cloud/library/qwen2-vl-7b-instruct/) | Alibaba | China | Chats and reads pictures. | 3.8 GB |  | Apache 2.0 |
+| [Qwen2.5 0.5B Base](https://mindyard.threeum.cloud/library/qwen2.5-0.5b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 1000 MB, full set |  | Apache 2.0 |
+| [Qwen2.5 1.5B Base](https://mindyard.threeum.cloud/library/qwen2.5-1.5b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 3.1 GB, full set |  | Apache 2.0 |
+| [Qwen2.5 14B Base](https://mindyard.threeum.cloud/library/qwen2.5-14b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 29.6 GB, full set |  | Apache 2.0 |
+| [Qwen2.5 14B Instruct 1M](https://mindyard.threeum.cloud/library/qwen2.5-14b-instruct-1m/) | Alibaba | China | Chats, and can take in very long texts, up to a million tokens. | 7.3 GB | ✓ | Apache 2.0 |
+| [Qwen2.5 32B Base](https://mindyard.threeum.cloud/library/qwen2.5-32b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 65.5 GB, full set |  | Apache 2.0 |
+| [Qwen2.5 7B Base](https://mindyard.threeum.cloud/library/qwen2.5-7b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 15.2 GB, full set |  | Apache 2.0 |
+| [Qwen2.5 7B Instruct 1M](https://mindyard.threeum.cloud/library/qwen2.5-7b-instruct-1m/) | Alibaba | China | Chats, and can take in very long texts, up to a million tokens. | 3.8 GB | ✓ | Apache 2.0 |
+| [Qwen2.5 Coder 0.5B Base](https://mindyard.threeum.cloud/library/qwen2.5-coder-0.5b-base/) | Alibaba | China | A base model for code. It finishes code you start and does not chat. | 369 MB |  | Apache 2.0 |
+| [Qwen2.5 Coder 1.5B Base](https://mindyard.threeum.cloud/library/qwen2.5-coder-1.5b-base/) | Alibaba | China | A base model for code. It finishes code you start and does not chat. | 1.6 GB |  | Apache 2.0 |
+| [Qwen2.5 Coder 14B Base](https://mindyard.threeum.cloud/library/qwen2.5-coder-14b-base/) | Alibaba | China | A base model for code. It finishes code you start and does not chat. | 7.3 GB |  | Apache 2.0 |
+| [Qwen2.5 Coder 32B Base](https://mindyard.threeum.cloud/library/qwen2.5-coder-32b-base/) | Alibaba | China | A base model for code. It finishes code you start and does not chat. | 15.9 GB |  | Apache 2.0 |
+| [Qwen2.5 Coder 7B Base](https://mindyard.threeum.cloud/library/qwen2.5-coder-7b-base/) | Alibaba | China | A base model for code. It finishes code you start and does not chat. | 8.1 GB |  | Apache 2.0 |
+| [Qwen2.5 Math 1.5B Base](https://mindyard.threeum.cloud/library/qwen2.5-math-1.5b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 3.1 GB, full set |  | Apache 2.0 |
+| [Qwen2.5 Math 1.5B Instruct](https://mindyard.threeum.cloud/library/qwen2.5-math-1.5b-instruct/) | Alibaba | China | Works through math problems step by step. | 880 MB | ✓ | Apache 2.0 |
+| [Qwen2.5 Math 7B Base](https://mindyard.threeum.cloud/library/qwen2.5-math-7b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 15.2 GB, full set |  | Apache 2.0 |
+| [Qwen2.5 Math 7B Instruct](https://mindyard.threeum.cloud/library/qwen2.5-math-7b-instruct/) | Alibaba | China | Works through math problems step by step. | 3.8 GB | ✓ | Apache 2.0 |
 | [Qwen2.5 Omni 7B](https://mindyard.threeum.cloud/library/qwen2.5-omni-7b/) | Alibaba | China | Listens, reads pictures and answers out loud or in text. | 4.7 GB |  | Apache 2.0 |
+| [Qwen3 0.6B Base](https://mindyard.threeum.cloud/library/qwen3-0.6b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 639 MB |  | Apache 2.0 |
+| [Qwen3 1.7B Base](https://mindyard.threeum.cloud/library/qwen3-1.7b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 3.5 GB, full set |  | Apache 2.0 |
+| [Qwen3 14B Base](https://mindyard.threeum.cloud/library/qwen3-14b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 29.5 GB, full set |  | Apache 2.0 |
+| [Qwen3 235B A22B First Version](https://mindyard.threeum.cloud/library/qwen3-235b-a22b-first-version/) | Alibaba | China | The first release of this Qwen3. You can turn its thinking on or off. | 142.2 GB | ✓ | Apache 2.0 |
+| [Qwen3 235B A22B Thinking 2507](https://mindyard.threeum.cloud/library/qwen3-235b-a22b-thinking-2507/) | Alibaba | China | Thinks step by step before it answers, for math, science and code. | 112.4 GB | ✓ | Apache 2.0 |
+| [Qwen3 30B A3B Base](https://mindyard.threeum.cloud/library/qwen3-30b-a3b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 61.1 GB, full set |  | Apache 2.0 |
+| [Qwen3 30B A3B First Version](https://mindyard.threeum.cloud/library/qwen3-30b-a3b-first-version/) | Alibaba | China | The first release of this Qwen3. You can turn its thinking on or off. | 18.6 GB | ✓ | Apache 2.0 |
+| [Qwen3 30B A3B Thinking 2507](https://mindyard.threeum.cloud/library/qwen3-30b-a3b-thinking-2507/) | Alibaba | China | Thinks step by step before it answers, for math, science and code. | 14.7 GB | ✓ | Apache 2.0 |
+| [Qwen3 4B Base](https://mindyard.threeum.cloud/library/qwen3-4b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 8.1 GB, full set |  | Apache 2.0 |
+| [Qwen3 4B First Version](https://mindyard.threeum.cloud/library/qwen3-4b-first-version/) | Alibaba | China | The first release of this Qwen3. You can turn its thinking on or off. | 2.5 GB | ✓ | Apache 2.0 |
+| [Qwen3 4B Thinking 2507](https://mindyard.threeum.cloud/library/qwen3-4b-thinking-2507/) | Alibaba | China | Thinks step by step before it answers, for math, science and code. | 2.1 GB | ✓ | Apache 2.0 |
+| [Qwen3 8B Base](https://mindyard.threeum.cloud/library/qwen3-8b-base/) | Alibaba | China | A base model, the starting point for your own training. It continues text and does not chat. | 8.7 GB |  | Apache 2.0 |
 | [Qwen3 ASR 0.6B](https://mindyard.threeum.cloud/library/qwen3-asr-0.6b/) | Alibaba | China | Turns speech into text. | 1.9 GB, full set |  | Apache 2.0 |
 | [Qwen3 ASR 1.7B](https://mindyard.threeum.cloud/library/qwen3-asr-1.7b/) | Alibaba | China | Turns speech into text. | 4.7 GB, full set |  | Apache 2.0 |
+| [Qwen3 Coder REAP 363B A35B](https://mindyard.threeum.cloud/library/qwen3-coder-reap-363b-a35b/) | Cerebras | USA | The big Qwen3 Coder made smaller by Cerebras. For servers. | 173.5 GB | ✓ | Apache 2.0 |
 | [Qwen3 Next 80B A3B Thinking](https://mindyard.threeum.cloud/library/qwen3-next-80b-a3b-thinking/) | Alibaba | China | Thinks step by step before it answers. | 38.3 GB | ✓ | Apache 2.0 |
 | [Qwen3 Omni 30B A3B Instruct](https://mindyard.threeum.cloud/library/qwen3-omni-30b-a3b-instruct/) | Alibaba | China | Listens, reads pictures and answers out loud or in text. | 18.6 GB |  | Apache 2.0 |
 | [Qwen3 Reranker 0.6B](https://mindyard.threeum.cloud/library/qwen3-reranker-0.6b/) | Alibaba | China | Sorts search results, best match first. It does not chat. | 1.2 GB, full set |  | Apache 2.0 |
@@ -555,12 +676,27 @@
 | [Qwen3 TTS 12Hz 1.7B Base](https://mindyard.threeum.cloud/library/qwen3-tts-12hz-1.7b-base/) | Alibaba | China | Reads text out loud in 10 languages, in a voice you give it. | 4.5 GB, full set |  | Apache 2.0 |
 | [Qwen3 TTS 12Hz 1.7B CustomVoice](https://mindyard.threeum.cloud/library/qwen3-tts-12hz-1.7b-customvoice/) | Alibaba | China | Turns text into speech. | 4.5 GB, full set |  | Apache 2.0 |
 | [Qwen3 TTS 12Hz 1.7B VoiceDesign](https://mindyard.threeum.cloud/library/qwen3-tts-12hz-1.7b-voicedesign/) | Alibaba | China | Turns text into speech. | 4.5 GB, full set |  | Apache 2.0 |
+| [Qwen3 VL 235B A22B Thinking](https://mindyard.threeum.cloud/library/qwen3-vl-235b-a22b-thinking/) | Alibaba | China | Reads pictures and video, and thinks step by step before it answers. | 249.9 GB |  | Apache 2.0 |
+| [Qwen3 VL 2B Thinking](https://mindyard.threeum.cloud/library/qwen3-vl-2b-thinking/) | Alibaba | China | Reads pictures and video, and thinks step by step before it answers. | 1.1 GB |  | Apache 2.0 |
+| [Qwen3 VL 30B A3B Thinking](https://mindyard.threeum.cloud/library/qwen3-vl-30b-a3b-thinking/) | Alibaba | China | Reads pictures and video, and thinks step by step before it answers. | 18.6 GB |  | Apache 2.0 |
+| [Qwen3 VL 32B Thinking](https://mindyard.threeum.cloud/library/qwen3-vl-32b-thinking/) | Alibaba | China | Reads pictures and video, and thinks step by step before it answers. | 19.8 GB |  | Apache 2.0 |
+| [Qwen3 VL 4B Thinking](https://mindyard.threeum.cloud/library/qwen3-vl-4b-thinking/) | Alibaba | China | Reads pictures and video, and thinks step by step before it answers. | 2.5 GB |  | Apache 2.0 |
+| [Qwen3 VL 8B Thinking](https://mindyard.threeum.cloud/library/qwen3-vl-8b-thinking/) | Alibaba | China | Reads pictures and video, and thinks step by step before it answers. | 5.0 GB |  | Apache 2.0 |
 | [Qwen3 VL Embedding 2B](https://mindyard.threeum.cloud/library/qwen3-vl-embedding-2b/) | Alibaba | China | Turns text, pictures and video into numbers, so your tools can search by meaning. | 4.3 GB, full set |  | Apache 2.0 |
 | [Qwen3 VL Embedding 8B](https://mindyard.threeum.cloud/library/qwen3-vl-embedding-8b/) | Alibaba | China | Turns text, pictures and video into numbers, so your tools can search by meaning. | 16.3 GB, full set |  | Apache 2.0 |
+| [Qwen3.5 0.8B Base](https://mindyard.threeum.cloud/library/qwen3.5-0.8b-base/) | Alibaba | China | A base model that also takes pictures, the starting point for your own training. It does not chat. | 563 MB |  | Apache 2.0 |
+| [Qwen3.5 2B Base](https://mindyard.threeum.cloud/library/qwen3.5-2b-base/) | Alibaba | China | A base model that also takes pictures, the starting point for your own training. It does not chat. | 4.6 GB, full set |  | Apache 2.0 |
+| [Qwen3.5 35B A3B Base](https://mindyard.threeum.cloud/library/qwen3.5-35b-a3b-base/) | Alibaba | China | A base model that also takes pictures, the starting point for your own training. It does not chat. | 71.9 GB, full set |  | Apache 2.0 |
+| [Qwen3.5 397B A17B](https://mindyard.threeum.cloud/library/qwen3.5-397b-a17b/) | Alibaba | China | The biggest Qwen3.5. Chats, reads pictures and works with tools. For servers. | 421.5 GB |  | Apache 2.0 |
+| [Qwen3.5 4B Base](https://mindyard.threeum.cloud/library/qwen3.5-4b-base/) | Alibaba | China | A base model that also takes pictures, the starting point for your own training. It does not chat. | 9.3 GB, full set |  | Apache 2.0 |
+| [Qwen3.5 9B Base](https://mindyard.threeum.cloud/library/qwen3.5-9b-base/) | Alibaba | China | A base model that also takes pictures, the starting point for your own training. It does not chat. | 19.3 GB, full set |  | Apache 2.0 |
 | [QwQ](https://mindyard.threeum.cloud/library/qwq/) | Alibaba | China | Chats and writes, and works with tools. | 19.9 GB | ✓ | Apache 2.0 |
+| [QwQ 32B Preview](https://mindyard.threeum.cloud/library/qwq-32b-preview/) | Alibaba | China | The first test version of QwQ. Thinks out loud before it answers. | 15.9 GB | ✓ | Apache 2.0 |
 | [Rakutenai 3](https://mindyard.threeum.cloud/library/rakutenai-3/) | Rakuten | Elsewhere | A very large open Japanese model. | 673.2 GB, full set |  | Apache 2.0 |
 | [Reka Flash](https://mindyard.threeum.cloud/library/reka-flash/) | Reka | USA | An open reasoning model for chat and code. | 10.9 GB | ✓ | Apache 2.0 |
+| [Reka Flash 3](https://mindyard.threeum.cloud/library/reka-flash-3/) | Reka | USA | Thinks before it answers. A good all-round model. | 10.9 GB | ✓ | Apache 2.0 |
 | [ResNet 50](https://mindyard.threeum.cloud/library/resnet-50/) | Microsoft | USA | Finds and sorts what is in a picture. It does not chat. | 103 MB, full set |  | Apache 2.0 |
+| [Ripple 65B Preview](https://mindyard.threeum.cloud/library/ripple-65b-preview/) | Ricursive Intelligence | USA | Codes and works with tools on very long texts. For very large computers. | 129.6 GB, full set |  | Apache 2.0 |
 | [Rnj 1](https://mindyard.threeum.cloud/library/rnj-1/) | Essential AI | USA | Chats and writes, and works with tools. | 4.2 GB | ✓ | Apache 2.0 |
 | [RoBERTa Base](https://mindyard.threeum.cloud/library/roberta-base/) | Meta | USA | Understands text, for sorting, tagging and search. It does not chat. | 502 MB, full set |  | MIT |
 | [RoBERTa Large](https://mindyard.threeum.cloud/library/roberta-large/) | Meta | USA | Understands text, for sorting, tagging and search. It does not chat. | 1.4 GB, full set |  | MIT |
@@ -575,6 +711,8 @@
 | [Sarvam](https://mindyard.threeum.cloud/library/sarvam/) | Sarvam AI | Elsewhere | Thinks before it answers, for harder questions. | 424.2 GB, full set |  | Apache 2.0 |
 | [Sarvam Translate](https://mindyard.threeum.cloud/library/sarvam-translate/) | Sarvam AI | Elsewhere | Translates between languages. | 8.6 GB, full set |  | GPL-3.0 (Gemma 3 base) |
 | [Sea Lion](https://mindyard.threeum.cloud/library/sea-lion/) | AI Singapore | Elsewhere | Chats and reads pictures, and works with tools. | 16.8 GB | ✓ | MIT |
+| [Seed Coder 8B Instruct](https://mindyard.threeum.cloud/library/seed-coder-8b-instruct/) | ByteDance | China | Writes and fixes code. | 4.2 GB | ✓ | MIT |
+| [Seed Coder 8B Reasoning](https://mindyard.threeum.cloud/library/seed-coder-8b-reasoning/) | ByteDance | China | Thinks through hard coding problems before it answers. | 4.2 GB | ✓ | MIT |
 | [Seed OSS 36B Instruct](https://mindyard.threeum.cloud/library/seed-oss-36b-instruct/) | ByteDance | China | Chats and writes. | 17.6 GB | ✓ | Apache 2.0 |
 | [Shieldstral 1.0 3B](https://mindyard.threeum.cloud/library/shieldstral-1.0-3b/) | Mistral AI | EU | Checks text for unsafe content. | 7.7 GB, full set |  | Apache 2.0 |
 | [SigLIP 2 Base](https://mindyard.threeum.cloud/library/siglip-2-base/) | Google | USA | Matches pictures with words in many languages. | 1.5 GB, full set |  | Apache 2.0 |
@@ -583,8 +721,15 @@
 | [SigLIP Large 384](https://mindyard.threeum.cloud/library/siglip-so400m-patch14-384/) | Google | USA | Matches pictures with words. It does not chat. | 3.5 GB, full set |  | Apache 2.0 |
 | [Smaug 34B v0.1](https://mindyard.threeum.cloud/library/smaug-34b-v0.1/) | Abacus.AI | USA | A base model, the starting point for your own training. It continues text and does not chat. | 68.8 GB, full set |  | Apache 2.0 |
 | [SmolLM](https://mindyard.threeum.cloud/library/smollm/) | Hugging Face | USA | Chats and writes. | 145 MB | ✓ | Apache 2.0 |
+| [SmolLM 1.7B Base](https://mindyard.threeum.cloud/library/smollm-1.7b-base/) | Hugging Face |  | A base model, the starting point for your own training. It continues text and does not chat. | 25.0 GB, full set |  | Apache 2.0 |
+| [SmolLM 135M Base](https://mindyard.threeum.cloud/library/smollm-135m-base/) | Hugging Face |  | A base model, the starting point for your own training. It continues text and does not chat. | 2.1 GB, full set |  | Apache 2.0 |
 | [SmolLM 2](https://mindyard.threeum.cloud/library/smollm2/) | Hugging Face | USA | Chats and writes, and works with tools. | 94 MB | ✓ | Apache 2.0 |
+| [SmolLM 360M Base](https://mindyard.threeum.cloud/library/smollm-360m-base/) | Hugging Face |  | A base model, the starting point for your own training. It continues text and does not chat. | 5.5 GB, full set |  | Apache 2.0 |
+| [SmolLM2 1.7B Base](https://mindyard.threeum.cloud/library/smollm2-1.7b-base/) | Hugging Face |  | A base model, the starting point for your own training. It continues text and does not chat. | 3.4 GB, full set |  | Apache 2.0 |
+| [SmolLM2 135M Base](https://mindyard.threeum.cloud/library/smollm2-135m-base/) | Hugging Face |  | A base model, the starting point for your own training. It continues text and does not chat. | 101 MB |  | Apache 2.0 |
+| [SmolLM2 360M Base](https://mindyard.threeum.cloud/library/smollm2-360m-base/) | Hugging Face |  | A base model, the starting point for your own training. It continues text and does not chat. | 727 MB, full set |  | Apache 2.0 |
 | [SmolLM3 3B](https://mindyard.threeum.cloud/library/smollm3-3b/) | Hugging Face | USA | Chats and writes. | 1.9 GB | ✓ | Apache 2.0 |
+| [SmolLM3 3B Base](https://mindyard.threeum.cloud/library/smollm3-3b-base/) | Hugging Face |  | A base model, the starting point for your own training. It continues text and does not chat. | 41.6 GB, full set |  | Apache 2.0 |
 | [SmolVLA](https://mindyard.threeum.cloud/library/smolvla/) | LeRobot | USA | Sees, reads and moves a robot arm. A small base for your own training. | 907 MB, full set |  | Apache 2.0 |
 | [Snowflake Arctic Embed](https://mindyard.threeum.cloud/library/snowflake-arctic-embed/) | Snowflake | USA | Turns text into numbers, so an app can search by meaning. | 1.3 GB, full set |  | Apache 2.0 |
 | [Snowflake Arctic Embed 2](https://mindyard.threeum.cloud/library/snowflake-arctic-embed2/) | Snowflake | USA | Turns text into numbers, so an app can search by meaning. | 2.3 GB, full set |  | Apache 2.0 |
@@ -664,6 +809,7 @@
 | [XLM RoBERTa Base](https://mindyard.threeum.cloud/library/xlm-roberta-base/) | Meta | USA | Understands text, for sorting, tagging and search. It does not chat. | 1.1 GB, full set |  | MIT |
 | [XLM RoBERTa Large](https://mindyard.threeum.cloud/library/xlm-roberta-large/) | Meta | USA | Understands text, for sorting, tagging and search. It does not chat. | 2.3 GB, full set |  | MIT |
 | [Yi](https://mindyard.threeum.cloud/library/yi/) | 01.AI | China | Chats and writes. | 3.0 GB | ✓ | Apache 2.0 |
+| [Yi 1.5 6B Base](https://mindyard.threeum.cloud/library/yi-1.5-6b-base/) | 01.AI | China | A base model, the starting point for your own training. It continues text and does not chat. | 12.1 GB, full set |  | Apache 2.0 |
 | [Yi 34B Base](https://mindyard.threeum.cloud/library/yi-34b-base/) | 01.AI | China | A base model, the starting point for your own training. It continues text and does not chat. | 68.8 GB, full set |  | Apache 2.0 |
 | [Yi 34B Chat](https://mindyard.threeum.cloud/library/yi-34b-chat/) | 01.AI | China | Chats and writes. One of the early open chat models. | 68.8 GB, full set |  | Apache 2.0 |
 | [Yi 6B Base](https://mindyard.threeum.cloud/library/yi-6b-base/) | 01.AI | China | A base model, the starting point for your own training. It continues text and does not chat. | 12.1 GB, full set |  | Apache 2.0 |
@@ -675,6 +821,7 @@
 | [Zamba 2](https://mindyard.threeum.cloud/library/zamba2/) | Zyphra | USA | Small hybrid open models that run fast on modest hardware. | 14.7 GB, full set |  | Apache 2.0 |
 | [Zephyr](https://mindyard.threeum.cloud/library/zephyr/) | Hugging Face H4 | USA | Chats and writes. | 67.8 GB | ✓ | MIT (7b); Apache 2.0 (141b) |
 | [Zephyr 7B Alpha](https://mindyard.threeum.cloud/library/zephyr-7b-alpha/) | Hugging Face | USA | Chats and writes. One of the early open chat models. | 14.5 GB, full set |  | MIT |
+| [Zephyr 7B SFT](https://mindyard.threeum.cloud/library/zephyr-7b-sft/) | Hugging Face |  | The halfway step of the well-known Zephyr. Chats and writes. | 14.5 GB, full set |  | Apache 2.0 |
 | [zerank 2](https://mindyard.threeum.cloud/library/zerank-2/) | ZeroEntropy | USA | Sorts search results, best match first. It does not chat. | 8.1 GB, full set |  | Apache 2.0 |
 | [Zonos v0.1](https://mindyard.threeum.cloud/library/zonos-v0.1/) | Zyphra | USA | Natural speech with control over speed, pitch and feeling. | 3.2 GB, full set |  | Apache 2.0 |
 | [ZONOS3 Mini](https://mindyard.threeum.cloud/library/zonos3-mini/) | Zyphra | USA | Small and quick, in 43 languages. Made to run on phones and laptops. | 1.8 GB, full set |  | Apache 2.0 |
@@ -685,9 +832,9 @@ These models are not in the archive, but read the note before you use one.
 
 - **Ask before you copy a voice.** This model can copy a voice from a short recording. Only copy a real person's voice if they said yes. *Chatterbox, Chatterbox Turbo, CosyVoice 2, CosyVoice 3, Dia 1.6B, Dia2 2B, Maya 2 Native, Ming 3.0 TTS 0.5B, OpenVoice V2, Qwen3 TTS 12Hz 0.6B Base, Qwen3 TTS 12Hz 1.7B Base, VoxCPM1.5, VoxCPM2, Zonos v0.1, ZONOS3 Mini*
 - **Old file type.** A part of this model comes in an older file type that can hide code. We read the inside and found only the model. Newer tools may still warn you. *Chatterbox, Chatterbox Turbo, CosyVoice 2, CosyVoice 3, DeepSeek LLM 67B, DeepSeek LLM 7B, DeepSeek Math 7B, Janus Pro 1B, Janus Pro 7B, Kimi Audio 7B, Kimi Audio 7B Base, Kokoro 82M, MeloTTS English, MOSS SoundEffect 2.0, OpenVoice V2, Soprano 1.1 80M, TripoSR, VoxCPM1.5, VoxCPM2*
+- **Comes with its maker's program.** Your tool may ask to run a small program from the maker. We scanned it and found nothing harmful. Say yes only if you trust the maker. *Clef 2, Clef Omni, Cogito v2 Preview 671B, DeepSeek Coder V2 0724, DeepSeek Coder V2 Lite Base, DeepSeek MoE 16B, DeepSeek Prover V2 671B, DeepSeek R1 0528, DeepSeek TNG R1T2 Chimera, DeepSeek V2 0628, DeepSeek V2 Lite Base, DeepSeek V2.5 1210, DeepSeek V3 0324, DeepSeek V3 Base, DeepSeek V3.1 Base, DeepSeek V3.1 Terminus, DeepSeek V4 Pro April, ERNIE 4.5 VL 28B A3B, GLM 4V 9B, InternVL3 14B, InternVL3 14B Instruct, InternVL3 1B, InternVL3 1B Instruct, InternVL3 2B, InternVL3 2B Instruct, InternVL3 38B, InternVL3 38B Instruct, InternVL3 8B, InternVL3 8B Instruct, Kimi Audio 7B, Kimi Audio 7B Base, Kimi K2, Kimi K2 0905, Kimi K2 Base, Kimi K2 Thinking, Kimi K2.5, Kimi Linear 48B A3B Base, Kimi VL A3B, Kimi VL A3B Thinking, Kimi VL A3B Thinking 2506, Ling 3.1 Flash, MAI DS R1, MiMo V2.5, MiMo V2.6 Flash RL, Moonlight 16B A3B, Moonlight 16B A3B Base, MoonViT SO 400M, MOSS Image Base, MOSS Image SFT, Nemotron 3 Ultra 550B A55B Base, Nemotron 3.5 Bolt 74B A9B, Nemotron 3.5 Decision 8B, Phi-3 Medium 4k Instruct, pplx-decider 1.2, pplx-embed 2 Context 0.6B, pplx-embed 2 Context 9B, pplx-embed 4B, Ripple 65B Preview*
 - **Free for learning, sign up for work.** Free to use for learning and research. To use it for business, its license asks you to register with the maker first. That is free too. *CogVideoX 1.5 5B, CogVideoX 1.5 5B Picture to Video, CogVideoX 5B, CogVideoX 5B Picture to Video, GLM 4 9B Chat, GLM 4 9B Chat 1M, GLM 4V 9B, GLM Edge 1.5B, GLM Edge 4B*
 - **License with extra rules.** You can use it, but its license has limits on how or by whom. Read it before you use it for work. *DeepSeek Coder 1.3B, DeepSeek Coder 33B, DeepSeek Coder 7B v1.5, DeepSeek Coder V2 0724, DeepSeek Coder V2 Lite Base, DeepSeek LLM 67B, DeepSeek LLM 7B, DeepSeek Math 7B, DeepSeek Math 7B RL, DeepSeek MoE 16B, DeepSeek Prover V1.5, DeepSeek V2 0628, DeepSeek V2 Lite Base, DeepSeek V2.5 1210, DeepSeek V3 Base, DeepSeek VL 1.3B, DeepSeek VL 7B, DeepSeek VL2, DeepSeek VL2 Small, DeepSeek VL2 Tiny, Janus 1.3B, Janus Pro 1B, Janus Pro 7B, JanusFlow 1.3B, Kimi Dev 72B*
-- **Comes with its maker's program.** Your tool may ask to run a small program from the maker. We read it and found nothing hidden. Say yes only if you trust the maker. *DeepSeek Coder V2 0724, DeepSeek Coder V2 Lite Base, DeepSeek MoE 16B, DeepSeek Prover V2 671B, DeepSeek R1 0528, DeepSeek V2 0628, DeepSeek V2 Lite Base, DeepSeek V2.5 1210, DeepSeek V3 0324, DeepSeek V3 Base, DeepSeek V3.1 Base, DeepSeek V3.1 Terminus, GLM 4V 9B, Kimi Audio 7B, Kimi Audio 7B Base, Kimi K2, Kimi K2 0905, Kimi K2 Base, Kimi K2 Thinking, Kimi K2.5, Kimi Linear 48B A3B Base, Kimi VL A3B, Kimi VL A3B Thinking, Kimi VL A3B Thinking 2506, Moonlight 16B A3B, Moonlight 16B A3B Base, MoonViT SO 400M*
 
 ## The archive
 

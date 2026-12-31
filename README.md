@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mindyard.threeum.cloud/library/"><img src="assets/cover.png" alt="The Library, spelled on the spines of books on a shelf. 800+ open models and growing. Take one home, free." width="760"></a>
+  <a href="https://mindyard.threeum.cloud/library/"><img src="assets/cover.png" alt="The Library, spelled on the spines of books on a shelf. 900+ open models and growing. Take one home, free." width="760"></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@ On Windows and on Macs with an Intel chip, you can download the models but the c
 
 | File | What it is |
 | --- | --- |
-| [library.json](library.json) | The list: 800+ models with maker, where they are made, license, sizes, warnings and where each file is |
+| [library.json](library.json) | The list: 900+ models with maker, where they are made, license, sizes, warnings and where each file is |
 | [CATALOG.md](CATALOG.md) | The same list, for reading |
 | [run.sh](run.sh) | The script that downloads a model and opens the chat |
 | [scripts/library.py](scripts/library.py) | Checks the list, and checks that every file is still there |
