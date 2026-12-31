@@ -15779,6 +15779,27 @@
    ]
   },
   {
+   "id": "inkling-2-small-full-set",
+   "name": "Inkling 2 Small Full Set",
+   "maker": "Thinking Machines",
+   "about": "The full files of Inkling 2 Small, for servers and for add-ons. Chats, reads pictures and works with tools.",
+   "license": "Apache 2.0",
+   "can": [
+    "tools",
+    "thinking",
+    "pictures"
+   ],
+   "sizes": [],
+   "original": {
+    "repo": "thinkingmachines/Inkling-2-Small",
+    "bytes": 393510044817,
+    "files": 36
+   },
+   "made_in": [
+    "USA"
+   ]
+  },
+  {
    "id": "inkling-small",
    "name": "Inkling Small",
    "maker": "Thinking Machines",
@@ -36063,6 +36084,33 @@
     {
      "title": "Old file type",
      "text": "Files of this age can hide code. We read the inside of these and found only the model. Newer tools may still warn you or refuse to open them."
+    }
+   ]
+  },
+  {
+   "id": "ultramarine-1.5-flash",
+   "name": "Ultramarine 1.5 Flash",
+   "maker": "Paper Instruments",
+   "about": "An add-on that trains Inkling 2 Small further for office work, finance and law. For servers.",
+   "license": "Apache 2.0",
+   "can": [
+    "tools",
+    "thinking",
+    "pictures"
+   ],
+   "sizes": [],
+   "original": {
+    "repo": "paperinstruments/Ultramarine-1.5-Flash-LoRA",
+    "bytes": 33438387347,
+    "files": 5
+   },
+   "made_in": [
+    "USA"
+   ],
+   "warnings": [
+    {
+     "title": "This is an add-on",
+     "text": "It does nothing by itself. It needs the full Inkling 2 Small, which is here too: Inkling 2 Small Full Set. Get that one first."
     }
    ]
   },

@@ -1,6 +1,6 @@
 # Every model in The Library
 
-967 models. This page is made from [library.json](library.json) by `scripts/library.py catalog`, so please do not edit it by hand.
+969 models. This page is made from [library.json](library.json) by `scripts/library.py catalog`, so please do not edit it by hand.
 
 **Smallest download** is the lightest version we list. Models marked *full set* have only the maker's original files, for developers and servers. **Chat line** means that one line in a terminal downloads the model and starts a chat. **Made in** is where the maker has its main office. It is empty when we could not confirm it.
 
@@ -327,6 +327,7 @@
 | [Inkling](https://mindyard.threeum.cloud/library/inkling/) | Thinking Machines | USA | Works with sound and text, and reads pictures. | 1904.8 GB, full set |  | Apache 2.0 |
 | [Inkling 2 Mini](https://mindyard.threeum.cloud/library/inkling-2-mini/) | Inkling | USA | Chats and reads pictures, and works with tools. | 16.6 GB | ✓ | Apache 2.0 |
 | [Inkling 2 Small](https://mindyard.threeum.cloud/library/inkling-2-small/) | Inkling | USA | Chats and reads pictures, and works with tools. | 354.2 GB | ✓ | Apache 2.0 |
+| [Inkling 2 Small Full Set](https://mindyard.threeum.cloud/library/inkling-2-small-full-set/) | Thinking Machines | USA | The full files of Inkling 2 Small, for servers and for add-ons. Chats, reads pictures and works with tools. | 393.5 GB, full set |  | Apache 2.0 |
 | [Inkling Small](https://mindyard.threeum.cloud/library/inkling-small/) | Thinking Machines | USA | Works with sound and text, and reads pictures. | 531.9 GB, full set |  | Apache 2.0 |
 | [InstructPix2Pix](https://mindyard.threeum.cloud/library/instructpix2pix/) | Tim Brooks | USA | One of the first models that changed a picture from a written request. | 5.5 GB, full set |  | MIT |
 | [INTELLECT 3.1](https://mindyard.threeum.cloud/library/intellect-3.1/) | Prime Intellect | USA | Chats and writes. | 213.7 GB, full set |  | MIT |
@@ -775,6 +776,7 @@
 | [UAE Large V1](https://mindyard.threeum.cloud/library/uae-large-v1/) | WhereIsAI |  | Turns text into numbers, so your tools can search by meaning. | 1.3 GB, full set |  | MIT |
 | [UI TARS 1.5 7B](https://mindyard.threeum.cloud/library/ui-tars-1.5-7b/) | ByteDance | China | Chats and reads pictures. | 33.2 GB, full set |  | Apache 2.0 |
 | [UI2Code N](https://mindyard.threeum.cloud/library/ui2code-n/) | Z.ai | China | Turns a picture of a screen into working page code. | 20.6 GB, full set |  | MIT |
+| [Ultramarine 1.5 Flash](https://mindyard.threeum.cloud/library/ultramarine-1.5-flash/) | Paper Instruments | USA | An add-on that trains Inkling 2 Small further for office work, finance and law. For servers. | 33.4 GB, full set |  | Apache 2.0 |
 | [VibeThinker 3B](https://mindyard.threeum.cloud/library/vibethinker-3b/) | Weibo | China | Thinks step by step before it answers. | 6.2 GB, full set |  | MIT |
 | [VibeVoice ASR](https://mindyard.threeum.cloud/library/vibevoice-asr/) | Microsoft | USA | Turns speech into text. | 17.3 GB, full set |  | MIT |
 | [Virtuoso Medium V2](https://mindyard.threeum.cloud/library/virtuoso-medium-v2/) | Arcee AI | USA | Chats and writes. | 65.5 GB, full set |  | Apache 2.0 |
@@ -835,6 +837,7 @@ These models are not in the archive, but read the note before you use one.
 - **Comes with its maker's program.** Your tool may ask to run a small program from the maker. We scanned it and found nothing harmful. Say yes only if you trust the maker. *Clef 2, Clef Omni, Cogito v2 Preview 671B, DeepSeek Coder V2 0724, DeepSeek Coder V2 Lite Base, DeepSeek MoE 16B, DeepSeek Prover V2 671B, DeepSeek R1 0528, DeepSeek TNG R1T2 Chimera, DeepSeek V2 0628, DeepSeek V2 Lite Base, DeepSeek V2.5 1210, DeepSeek V3 0324, DeepSeek V3 Base, DeepSeek V3.1 Base, DeepSeek V3.1 Terminus, DeepSeek V4 Pro April, ERNIE 4.5 VL 28B A3B, GLM 4V 9B, InternVL3 14B, InternVL3 14B Instruct, InternVL3 1B, InternVL3 1B Instruct, InternVL3 2B, InternVL3 2B Instruct, InternVL3 38B, InternVL3 38B Instruct, InternVL3 8B, InternVL3 8B Instruct, Kimi Audio 7B, Kimi Audio 7B Base, Kimi K2, Kimi K2 0905, Kimi K2 Base, Kimi K2 Thinking, Kimi K2.5, Kimi Linear 48B A3B Base, Kimi VL A3B, Kimi VL A3B Thinking, Kimi VL A3B Thinking 2506, Ling 3.1 Flash, MAI DS R1, MiMo V2.5, MiMo V2.6 Flash RL, Moonlight 16B A3B, Moonlight 16B A3B Base, MoonViT SO 400M, MOSS Image Base, MOSS Image SFT, Nemotron 3 Ultra 550B A55B Base, Nemotron 3.5 Bolt 74B A9B, Nemotron 3.5 Decision 8B, Phi-3 Medium 4k Instruct, pplx-decider 1.2, pplx-embed 2 Context 0.6B, pplx-embed 2 Context 9B, pplx-embed 4B, Ripple 65B Preview*
 - **Free for learning, sign up for work.** Free to use for learning and research. To use it for business, its license asks you to register with the maker first. That is free too. *CogVideoX 1.5 5B, CogVideoX 1.5 5B Picture to Video, CogVideoX 5B, CogVideoX 5B Picture to Video, GLM 4 9B Chat, GLM 4 9B Chat 1M, GLM 4V 9B, GLM Edge 1.5B, GLM Edge 4B*
 - **License with extra rules.** You can use it, but its license has limits on how or by whom. Read it before you use it for work. *DeepSeek Coder 1.3B, DeepSeek Coder 33B, DeepSeek Coder 7B v1.5, DeepSeek Coder V2 0724, DeepSeek Coder V2 Lite Base, DeepSeek LLM 67B, DeepSeek LLM 7B, DeepSeek Math 7B, DeepSeek Math 7B RL, DeepSeek MoE 16B, DeepSeek Prover V1.5, DeepSeek V2 0628, DeepSeek V2 Lite Base, DeepSeek V2.5 1210, DeepSeek V3 Base, DeepSeek VL 1.3B, DeepSeek VL 7B, DeepSeek VL2, DeepSeek VL2 Small, DeepSeek VL2 Tiny, Janus 1.3B, Janus Pro 1B, Janus Pro 7B, JanusFlow 1.3B, Kimi Dev 72B*
+- **This is an add-on.** It does nothing by itself. It needs the full Inkling 2 Small, which is here too: Inkling 2 Small Full Set. Get that one first. *Ultramarine 1.5 Flash*
 
 ## The archive
 
