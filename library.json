@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "models": [
   {
    "id": "ace-step-1.5",
@@ -23766,7 +23766,7 @@
   {
    "id": "muse-glimmer",
    "name": "Muse Glimmer",
-   "maker": "Muse",
+   "maker": "Meta",
    "about": "Chats and reads pictures, and works with tools.",
    "license": "Apache 2.0",
    "can": [
@@ -23830,6 +23830,102 @@
    },
    "made_in": [
     "USA"
+   ]
+  },
+  {
+   "id": "muse-spark-open",
+   "name": "Muse Spark Open",
+   "maker": "Meta",
+   "about": "Chats, thinks, reads pictures and works with tools. Very large, for servers.",
+   "license": "Muse Model License",
+   "can": [
+    "tools",
+    "thinking",
+    "pictures"
+   ],
+   "sizes": [
+    {
+     "size": "standard",
+     "versions": [
+      {
+       "version": "lighter",
+       "id": "muse-spark-open-lighter",
+       "bytes": 315321453219,
+       "chat": false,
+       "repo": "unsloth/Muse-Spark-Open-816B-A42B-GGUF",
+       "files": [
+        "UD-Q2_K_XL/Muse-Spark-Open-816B-A42B-UD-Q2_K_XL-00001-of-00008.gguf",
+        "UD-Q2_K_XL/Muse-Spark-Open-816B-A42B-UD-Q2_K_XL-00002-of-00008.gguf",
+        "UD-Q2_K_XL/Muse-Spark-Open-816B-A42B-UD-Q2_K_XL-00003-of-00008.gguf",
+        "UD-Q2_K_XL/Muse-Spark-Open-816B-A42B-UD-Q2_K_XL-00004-of-00008.gguf",
+        "UD-Q2_K_XL/Muse-Spark-Open-816B-A42B-UD-Q2_K_XL-00005-of-00008.gguf",
+        "UD-Q2_K_XL/Muse-Spark-Open-816B-A42B-UD-Q2_K_XL-00006-of-00008.gguf",
+        "UD-Q2_K_XL/Muse-Spark-Open-816B-A42B-UD-Q2_K_XL-00007-of-00008.gguf",
+        "UD-Q2_K_XL/Muse-Spark-Open-816B-A42B-UD-Q2_K_XL-00008-of-00008.gguf",
+        "mmproj-F16.gguf",
+        "LICENSE.md"
+       ]
+      },
+      {
+       "version": "standard",
+       "id": "muse-spark-open",
+       "bytes": 509598035139,
+       "chat": false,
+       "repo": "unsloth/Muse-Spark-Open-816B-A42B-GGUF",
+       "files": [
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00001-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00002-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00003-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00004-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00005-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00006-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00007-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00008-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00009-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00010-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00011-of-00012.gguf",
+        "UD-Q4_K_XL/Muse-Spark-Open-816B-A42B-UD-Q4_K_XL-00012-of-00012.gguf",
+        "mmproj-F16.gguf",
+        "LICENSE.md"
+       ]
+      },
+      {
+       "version": "better",
+       "id": "muse-spark-open-better",
+       "bytes": 873832065940,
+       "chat": false,
+       "repo": "ggml-org/Muse-Spark-Open-816B-A42B-GGUF",
+       "files": [
+        "Muse-Spark-Open-816B-A42B-Q8_0-00001-of-00010.gguf",
+        "Muse-Spark-Open-816B-A42B-Q8_0-00002-of-00010.gguf",
+        "Muse-Spark-Open-816B-A42B-Q8_0-00003-of-00010.gguf",
+        "Muse-Spark-Open-816B-A42B-Q8_0-00004-of-00010.gguf",
+        "Muse-Spark-Open-816B-A42B-Q8_0-00005-of-00010.gguf",
+        "Muse-Spark-Open-816B-A42B-Q8_0-00006-of-00010.gguf",
+        "Muse-Spark-Open-816B-A42B-Q8_0-00007-of-00010.gguf",
+        "Muse-Spark-Open-816B-A42B-Q8_0-00008-of-00010.gguf",
+        "Muse-Spark-Open-816B-A42B-Q8_0-00009-of-00010.gguf",
+        "Muse-Spark-Open-816B-A42B-Q8_0-00010-of-00010.gguf",
+        "mmproj-Muse-Spark-Open-816B-A42B-Q8_0.gguf",
+        "LICENSE.md"
+       ]
+      }
+     ]
+    }
+   ],
+   "original": {
+    "repo": "unsloth/Muse-Spark-Open-816B-A42B",
+    "bytes": 1644365710557,
+    "files": 77
+   },
+   "made_in": [
+    "USA"
+   ],
+   "warnings": [
+    {
+     "title": "License with extra rules",
+     "text": "You can use it, but its license has limits on how or by whom. Read it before you use it for work."
+    }
    ]
   },
   {

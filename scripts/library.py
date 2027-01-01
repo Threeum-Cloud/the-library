@@ -23,6 +23,7 @@ CAN = {"tools", "thinking", "pictures", "sound", "search", "decision", "voice", 
 MADE_IN = {"USA", "EU", "UK", "China", "elsewhere"}
 # Small files that sit next to a model but are not the model.
 HELPER = re.compile(r"mmproj|imatrix|mtp|draft|dflash|dspark|eagle3", re.I)
+EXTRA = re.compile(r"^(mmproj[\w.-]*\.gguf|LICENSE(\.md)?)$")
 ARCHIVE = ["Uncensored", "Code that can be tricked", "Runs its maker's code", "Read the license first", "Old file types"]
 REPO = re.compile(r"[\w.-]+/[\w.-]+")
 
@@ -78,8 +79,10 @@ def problems(models):
                 say(f"{v['id']} has a wrong size")
             if not REPO.fullmatch(v["repo"]):
                 say(f"{v['id']}: repo is not maker/name")
-            for f in v["files"] or [""]:
-                if not f.endswith(".gguf") or HELPER.search(f) or ".." in f:
+            # a picture reader (mmproj) and the license may come along with a model, never alone
+            main = [f for f in v["files"] if not EXTRA.search(f)]
+            for f in v["files"] if main else [""]:
+                if ".." in f or not (EXTRA.search(f) or f.endswith(".gguf") and not HELPER.search(f)):
                     say(f"{v['id']}: {f!r} is not a model file")
     return bad
 
@@ -146,7 +149,7 @@ def ask(job):
             req = urllib.request.Request(url, headers={"User-Agent": "the-library-link-check", "Range": "bytes=0-3"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 start, total = r.read(4), int((r.headers.get("Content-Range") or "/0").split("/")[1])
-            return total, None if start == b"GGUF" else f"{name}: {file} is not a model file"
+            return total, None if start == b"GGUF" or file.startswith("LICENSE") else f"{name}: {file} is not a model file"
         except urllib.error.HTTPError as x:
             why = f"HTTP {x.code}"
             if x.code not in (429, 500, 502, 503, 504):
